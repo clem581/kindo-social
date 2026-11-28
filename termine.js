@@ -120,13 +120,15 @@ async function main() {
   const kurse = art === 'kurse' ? naechsteWoche(heute) : null;
   const urls = art === 'woche' ? wochentage().map(t => `${BASIS}/veranstaltungen?zeitraum=tag&tag=${t}`)
     : art === 'heute' ? [`${BASIS}/veranstaltungen?zeitraum=tag&tag=${heute}`]
+    : art === 'tag' ? [`${BASIS}/veranstaltungen?zeitraum=tag&tag=${process.argv[3]}`] // Vorschau für ein bestimmtes Datum
+
     : art === 'morgen' ? [`${BASIS}/veranstaltungen?zeitraum=tag&tag=${new Date(new Date(heute + 'T12:00:00Z').getTime() + 864e5).toISOString().slice(0, 10)}`]
     // /kurse zeigt 50 je Seite, nach Beginn sortiert – von Samstag aus reicht Seite 1 oft nicht bis Sonntag
     : kurse ? [`${BASIS}/kurse`, `${BASIS}/kurse?seite=2`]
     : [`${BASIS}/veranstaltungen/wochenende`];
   let n = 0;
   const gesehen = new Set();
-  const stempelArt = art === 'morgen' || art === 'heute' ? 'story' : 'feed';
+  const stempelArt = ['morgen', 'heute', 'tag'].includes(art) ? 'story' : 'feed';
   for (const [i, url] of urls.entries()) {
     if (i) await new Promise(r => setTimeout(r, 2000));
     n += await liste(url, kurse, stempelArt, gesehen);

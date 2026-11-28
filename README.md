@@ -87,7 +87,7 @@ Auf kindo.at kann Clemens Veranstaltungen mit einem Verifiziert-Stempel versehen
 schreibt vor solche Zeilen ein Kennzeichen:
 
 - `✔ VERIFIZIERT „<Titel>“ – muss rein`: kommt in den Beitrag, sofern sie die übrigen Regeln
-  erfüllt (Uhrzeit, kein Gottesdienst …). Im Karussell als Tipp, bei der Story als der Tipp des Tages.
+  erfüllt (Uhrzeit, kein Gottesdienst …). Im Karussell als Tipp, bei den Storys als einer der fünf Tipps.
   Den Titel aus dem Kennzeichen als Feld `"verifiziert"` in den Tipp schreiben – daran erkennt
   `termine.js` beim nächsten Mal, dass sie schon dran war.
 - `✔ VERIFIZIERT – schon gezeigt (…)` bzw. `– gleiche Veranstaltung wie oben`: war schon im Feed
@@ -97,22 +97,27 @@ schreibt vor solche Zeilen ein Kennzeichen:
 Jede verifizierte Veranstaltung kommt so einmal in ein Karussell und einmal als Story.
 Geprüft wird für Karussells in `beitraege/*.json`, für die Story in `story/verlauf.txt`.
 
-## Täglich: Story „Tipp für <Wochentag>“ (KT-404)
+## Täglich: Storys „5 Tipps für <Wochentag>“ (KT-404)
 
-Eine Veranstaltung von morgen als Story-Bild (1080 × 1920), automatisch gepostet gegen 18 Uhr am
-Vortag (Routine „KinDo Story“). Die Story ist 24 Stunden zu sehen – am Vorabend und am Tag selbst –,
-darum steht im Bild der Wochentag, nie „heute“ oder „morgen“. Link-Sticker gehen über die
-Schnittstelle nicht; unten im Bild steht „Zur Veranstaltung: Link in der Bio“. Der Bio-Link
-**kindo.at/story** leitet auf die Veranstaltung in `story/link.txt` weiter, und die wechselt erst,
-wenn die neue Story wirklich online ist.
+Seit 29.11.2026 fünf Veranstaltungen von morgen als fünf Story-Bilder (je 1080 × 1920), automatisch
+gepostet am Vortag (Routine „KinDo Story“). Ein Balken mit fünf Feldern (eins je Tipp, in der Farbe
+seiner Kategorie, das aktuelle groß) zeigt, dass die Bilder zusammengehören. Die Storys sind 24 Stunden
+zu sehen – am Vorabend und am Tag selbst –, darum steht im Bild der Wochentag, nie „heute“ oder
+„morgen“. Link-Sticker gehen über die Schnittstelle nicht; auf dem letzten Bild steht „Zu den Tipps:
+Link in der Bio“. Der Bio-Link **kindo.at/story** leitet auf die Veranstaltung in `story/link.txt`
+weiter (vorerst Tipp 1, weil kindo.at/story nur eine Veranstaltung kennt), und die wechselt erst,
+wenn alle fünf Storys online sind.
 
 - `node termine.js morgen` listet die Termine von morgen (ein einziger Abruf).
-- Eine Datei `story/<tag>.json` anlegen: `datum` (`"2026-10-28"`), `tipp` (Felder wie oben) und
-  `link` (`https://www.kindo.at/veranstaltungen/<Nummer>`).
-- `node story.js story/<tag>.json` – Bild in `story/<tag>/01.png` (+ `01.jpg` für Instagram), dazu
-  `story/README.md`. Ältere Tage werden gelöscht, `story/verlauf.txt` merkt sich, was schon dran war.
-- `node story.js story/<tag>.json --posten` – dasselbe und dann als Story veröffentlichen (Schlüssel
-  wie bei `posten.js`). `story/<tag>/gepostet.json` verhindert doppeltes Posten.
+  `node termine.js tag 2026-11-30` dasselbe für ein bestimmtes Datum (Vorschau).
+- Eine Datei `story/<tag>.json` anlegen: `datum` (`"2026-10-28"`) und `tipps` – genau fünf, Felder
+  wie oben plus `link` (`https://www.kindo.at/veranstaltungen/<Nummer>`).
+- `node story.js story/<tag>.json` – Bilder `story/<tag>/01.png` … `05.png` (+ `.jpg` für Instagram),
+  dazu `story/README.md`. Ältere Tage werden gelöscht, `story/verlauf.txt` merkt sich je Tipp, was
+  schon dran war.
+- `node story.js story/<tag>.json --posten` – dasselbe und dann die fünf Storys nacheinander
+  veröffentlichen (Schlüssel wie bei `posten.js`). `story/<tag>/teil.json` merkt sich, welche schon
+  online sind (ein zweiter Lauf postet nur die fehlenden), `story/<tag>/gepostet.json` heißt: alle fertig.
 
 Einmalig nach dem Klonen: `npm ci`.
 
