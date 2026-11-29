@@ -1,0 +1,16 @@
+{
+  "art": "kurse",
+  "datum": "30.11. – 6.12.",
+  "tipps": [
+    { "start": "2026-11-30", "kategorie": "Sport", "titel": "Pikler-SpielRaum für 14–24 Monate", "satz": "Spielgruppe für Kleinkinder mit Mama oder Papa, 7 Einheiten, montags.", "wann": "ab Mo 30.11., 9:30 Uhr", "wo": "Pikler-SpielRaum, 2. Bezirk", "alter": "14–24 Monate", "preis": "175 €", "veranstalter": "Pikler-SpielRaum (Eingang Aloisgasse/Yogazentrum)" },
+    { "start": "2026-11-30", "kategorie": "Sport", "titel": "Fit fürs Lernen", "satz": "Bewegen, denken, ausprobieren – Training mit Freude, 4 Einheiten.", "wann": "ab Mo 30.11., 14:30 Uhr", "wo": "aspern Seestadt, 22. Bezirk", "alter": "5–7 Jahre", "veranstalter": "aspern Seestadt" },
+    { "start": "2026-11-30", "kategorie": "Lesen", "titel": "Schreibworkshop: Deutsch für Schulkinder", "satz": "Texte verfassen mit Lernbegleitung, 5 Einheiten von Mo bis Fr.", "wann": "ab Mo 30.11., 16:00 Uhr", "wo": "Sprachenstudio Wien, 6. Bezirk", "alter": "für Schulkinder", "preis": "270 €", "veranstalter": "Sprachenstudio Wien" },
+    { "start": "2026-11-30", "kategorie": "Sport", "titel": "Panda Padel Kindertraining", "satz": "Padel-Training für Kinder und Familien, 4 Einheiten, immer montags.", "wann": "ab Mo 30.11., 18:30 Uhr", "wo": "Panda Padel Seestadt, 22. Bezirk", "alter": "3–12 Jahre" },
+    { "start": "2026-12-01", "kategorie": "Schwimmen", "titel": "Babywasserplausch 1", "satz": "Der erste Schwimmkurs für die Kleinsten, 10 Einheiten, dienstags.", "wann": "ab Di 1.12., 11:20 Uhr", "wo": "Therme Wien, 10. Bezirk", "alter": "für Babys", "preis": "170 € + Eintritt", "veranstalter": "Therme Wien" },
+    { "start": "2026-12-01", "kategorie": "Basteln", "titel": "MINT Abenteuer", "satz": "Spielerisch experimentieren und staunen, mit Begleitung, 10 Einheiten.", "wann": "ab Di 1.12., 16:30 Uhr", "wo": "Spielringel, 18. Bezirk", "alter": "3–5 Jahre", "preis": "25 € je Termin", "veranstalter": "Spielringel" },
+    { "start": "2026-12-03", "kategorie": "Musik", "titel": "MiniSeestimmen – Kinderchor", "satz": "Spielerisch die eigene Stimme entdecken und gemeinsam singen, 7 Einheiten.", "wann": "ab Do 3.12., 16:00 Uhr", "wo": "Medienraum Seestadt, 22. Bezirk", "alter": "6–10 Jahre", "veranstalter": "Medienraum" },
+    { "start": "2026-12-04", "kategorie": "Sport", "titel": "Fußballkurs für Kindergartenkinder", "satz": "Spielerisch Fußball lernen und gemeinsam Spaß haben, 4 Einheiten.", "wann": "ab Fr 4.12., 16:30 Uhr", "wo": "aspern Seestadt, 22. Bezirk", "alter": "3–6 Jahre", "veranstalter": "aspern Seestadt" },
+    { "start": "2026-12-05", "kategorie": "Schwimmen", "titel": "Nemo Junior Schwimmkurs", "satz": "Schwimmen richtig lernen für Fortgeschrittene, 10 Einheiten, samstags.", "wann": "ab Sa 5.12., 10:45 Uhr", "wo": "Hallenbad Großfeldsiedlung, 21. Bezirk", "alter": "4–11 Jahre", "preis": "195 €", "veranstalter": "Hallenbad Großfeldsiedlung" },
+    { "start": "2026-12-06", "kategorie": "Sport", "titel": "Kletterzwerge – Fortsetzungskurs", "satz": "Aufbauend auf dem Grundkurs weiterklettern, 8 Einheiten, sonntags.", "wann": "ab So 6.12., 14:30 Uhr", "wo": "Kletterhalle Wien, 22. Bezirk", "alter": "7–9 Jahre", "preis": "235 €", "veranstalter": "Kletterhalle Wien" }
+  ]
+}
