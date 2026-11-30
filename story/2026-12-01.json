@@ -1,0 +1,10 @@
+{
+  "datum": "2026-12-01",
+  "tipps": [
+    { "kategorie": "Feste", "titel": "Weihnachtsmarkt am Spittelberg", "satz": "Weihnachtsmarkt in den barocken Gassen am Spittelberg.", "wann": "Di, 14 Uhr", "wo": "Spittelberg, 7. Bezirk", "alter": "alle Alter", "preis": "gratis", "link": "https://www.kindo.at/veranstaltungen/1152381" },
+    { "kategorie": "Theater", "titel": "Tri Tra Trallala – der Kasperl ist da", "satz": "Kasperltheater für Kinder im Einkaufsquartier Q19.", "wann": "Di, 15 & 17 Uhr", "wo": "Q19, 19. Bezirk", "alter": "3–8 Jahre", "preis": "gratis", "link": "https://www.kindo.at/veranstaltungen/1092940" },
+    { "kategorie": "Musik", "titel": "Musikgeschichten mit Roman", "satz": "Eine Erzählstunde mit Musik in der Bücherei.", "wann": "Di, 16 Uhr", "wo": "Bücherei Leberberg, 11. Bezirk", "alter": "5–10 Jahre", "link": "https://www.kindo.at/veranstaltungen/2183" },
+    { "kategorie": "Tanzen", "titel": "Tanzen für Kids und Teens", "satz": "Kostenloses Tanzangebot für Kinder und Teens.", "wann": "Di, 16 Uhr", "wo": "Tanzschule Schwebach, 22. Bezirk", "alter": "2–13 Jahre", "preis": "gratis", "link": "https://www.kindo.at/veranstaltungen/1091239" },
+    { "kategorie": "Sport", "titel": "Silat: Kungfu aus Malaysia", "satz": "Kostenloses Kampfkunst-Training für Kinder.", "wann": "Di, 16:30 & 17:30 Uhr", "wo": "Leopoldstadt, 2. Bezirk", "alter": "6–13 Jahre", "preis": "gratis", "link": "https://www.kindo.at/veranstaltungen/265433" }
+  ]
+}

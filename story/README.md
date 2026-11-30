@@ -1,23 +1,23 @@
-# 5 Tipps für Montag – 30.11.
+# 5 Tipps für Dienstag – 1.12.
 
-![Tipp 1: Weihnachtsdorf am Stephansplatz](2026-11-30/01.png)
+![Tipp 1: Weihnachtsmarkt am Spittelberg](2026-12-01/01.png)
 
-**1. Weihnachtsdorf am Stephansplatz:** https://www.kindo.at/veranstaltungen/243396
+**1. Weihnachtsmarkt am Spittelberg:** https://www.kindo.at/veranstaltungen/1152381
 
-![Tipp 2: Taekwondo zum Kennenlernen](2026-11-30/02.png)
+![Tipp 2: Tri Tra Trallala – der Kasperl ist da](2026-12-01/02.png)
 
-**2. Taekwondo zum Kennenlernen:** https://www.kindo.at/veranstaltungen/265230
+**2. Tri Tra Trallala – der Kasperl ist da:** https://www.kindo.at/veranstaltungen/1092940
 
-![Tipp 3: Elfentanz](2026-11-30/03.png)
+![Tipp 3: Musikgeschichten mit Roman](2026-12-01/03.png)
 
-**3. Elfentanz:** https://www.kindo.at/veranstaltungen/265186
+**3. Musikgeschichten mit Roman:** https://www.kindo.at/veranstaltungen/2183
 
-![Tipp 4: MINT-Labor: Eis und Schnee](2026-11-30/04.png)
+![Tipp 4: Tanzen für Kids und Teens](2026-12-01/04.png)
 
-**4. MINT-Labor: Eis und Schnee:** https://www.kindo.at/veranstaltungen/1366198
+**4. Tanzen für Kids und Teens:** https://www.kindo.at/veranstaltungen/1091239
 
-![Tipp 5: Klanglicht im Park](2026-11-30/05.png)
+![Tipp 5: Silat: Kungfu aus Malaysia](2026-12-01/05.png)
 
-**5. Klanglicht im Park:** https://www.kindo.at/veranstaltungen/1286742
+**5. Silat: Kungfu aus Malaysia:** https://www.kindo.at/veranstaltungen/265433
 
 Die Storys werden am Vortag automatisch gepostet. Der Bio-Link kindo.at/story führt danach auf Tipp 1.
