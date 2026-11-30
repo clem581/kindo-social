@@ -1,0 +1,24 @@
+{
+  "art": "woche",
+  "datum": "1. – 4.12.",
+  "tipps": [
+    { "kategorie": "Basteln", "titel": "Affen, Schlangen & böse Schwestern", "satz": "Workshop mit Märchen aus Bali im Weltmuseum Wien.", "wann": "Di, 15 Uhr", "wo": "Weltmuseum, 1. Bezirk", "alter": "3–6 Jahre", "preis": "4,50 €", "veranstalter": "Weltmuseum Wien" },
+    { "kategorie": "Musik", "titel": "Elfentanz", "satz": "Kostenloses Tanzangebot bei DoDo Dance am Spittelauer Platz.", "wann": "Di, 15 Uhr", "wo": "DoDo Dance, 9. Bezirk", "alter": "3–6 Jahre", "preis": "gratis", "veranstalter": "DoDo Dance" },
+    { "kategorie": "Basteln", "titel": "Weihnachtszauber und Origami", "satz": "Origami-Workshop im TU Transformer am Rennweg.", "wann": "Di, 16 Uhr", "wo": "TU Transformer, 3. Bezirk", "alter": "8–13 Jahre", "preis": "gratis", "veranstalter": "TU TRANSFORMER" },
+    { "kategorie": "Theater", "titel": "ACTION", "satz": "Offener Theaterworkshop für Kinder im Burgtheater.", "wann": "Di, 17 Uhr", "wo": "Burgtheater, 1. Bezirk", "alter": "8–13 Jahre", "preis": "gratis", "veranstalter": "Burgtheater, Community & Bildung" },
+    { "kategorie": "Theater", "titel": "Weihnacht im Winterwald", "satz": "Figurentheater-Vorstellung im Figurentheater Lilarum.", "wann": "Mi, 15 Uhr", "wo": "Lilarum, 3. Bezirk", "alter": "3–10 Jahre", "preis": "6 €", "veranstalter": "Figurentheater Lilarum" },
+    { "kategorie": "Sport", "titel": "Taekwondo zum Kennenlernen", "satz": "Kostenloses Schnuppertraining beim Verein Bushido.", "wann": "Mi, 15, 16 & 17 Uhr", "wo": "Bushido, 4. Bezirk", "alter": "4–13 Jahre", "preis": "gratis", "veranstalter": "Verein Bushido Kampfkunst und Körpertraining" },
+    { "kategorie": "Lesen", "titel": "Tour de Paul: Bilderbuchkino", "satz": "Bilderbuchkino in der Bücherei Weisselbad.", "wann": "Mi, 15:30 Uhr", "wo": "Bücherei Weisselbad, 21. Bezirk", "alter": "4–7 Jahre", "veranstalter": "Büchereien Wien · Bücherei Weisselbad" },
+    { "kategorie": "Feste", "titel": "Nikolo-Spaziergang", "satz": "Nikolo-Treffen im Park für Kinder.", "wann": "Mi, 16 Uhr", "wo": "Hilfswerk, 2. Bezirk", "alter": "bis 10 Jahre", "preis": "5 €", "veranstalter": "Nachbarschaftszentrum 02" },
+    { "kategorie": "Theater", "titel": "Kaspar – Krampus – Nikolo!", "satz": "Kindertheater im Theater Raumschiff im Amerlinghaus.", "wann": "Mi, 16:30 Uhr", "wo": "Theater Raumschiff, 7. Bezirk", "alter": "4–8 Jahre", "preis": "gratis", "veranstalter": "Theater Raumschiff" },
+    { "kategorie": "Theater", "titel": "Nikolo mit Kasperl und Pezi", "satz": "Kindertheater im Puppentheater der Wiener Urania.", "wann": "Do, 15 & 17 Uhr", "wo": "Urania, 1. Bezirk", "alter": "ab 4 Jahren", "veranstalter": "Wiener Urania – Puppentheater" },
+    { "kategorie": "Basteln", "titel": "DIGI-Werkstatt im Wissens°raum", "satz": "Kostenloser Workshop zum Programmieren, Tüfteln und Basteln.", "wann": "Do, 15 Uhr", "wo": "Wissens°raum, 5. Bezirk", "alter": "10–13 Jahre", "preis": "gratis", "veranstalter": "Verein ScienceCenter-Netzwerk" },
+    { "kategorie": "Draußen", "titel": "Winterfit für Kinder", "satz": "Kostenlose Bewegung im Freien auf der Kaiserwiese.", "wann": "Do, 16 Uhr", "wo": "Kaiserwiese, 2. Bezirk", "alter": "3–10 Jahre", "preis": "gratis", "veranstalter": "Schischule Ötscher Hohe Wand Wiese" },
+    { "kategorie": "Theater", "titel": "Das Schönbrunner Adventspiel", "satz": "Marionettentheater im Schloss Schönbrunn.", "wann": "Do, 16 Uhr", "wo": "Schönbrunn, 13. Bezirk", "alter": "4–12 Jahre", "preis": "Kinder 15 €", "veranstalter": "Marionettentheater Schloss Schönbrunn" },
+    { "kategorie": "Feste", "titel": "Der Nikolo im Brunnenviertel", "satz": "Nikolo-Besuch für Kinder und Familien am Brunnenmarkt.", "wann": "Do, 17 Uhr", "wo": "Brunnenmarkt, 16. Bezirk", "alter": "alle Alter" },
+    { "kategorie": "Feste", "titel": "Nikolo-Umzug in Ober St. Veit", "satz": "Der Nikolo zieht durch den Stadtteil und besucht Kinder.", "wann": "Fr, 15 Uhr", "wo": "Ober St. Veit, 13. Bezirk", "alter": "bis 12 Jahre", "preis": "gratis" },
+    { "kategorie": "Kino", "titel": "E.T. – Der Außerirdische", "satz": "Kinderfilm im Adventkino am Spittelberg.", "wann": "Fr, 15:30 Uhr", "wo": "Filmhaus Spittelberg, 7. Bezirk", "alter": "4–12 Jahre", "preis": "Kinder gratis", "veranstalter": "Filmhaus Spittelberg" },
+    { "kategorie": "Musik", "titel": "Topfgeklopf", "satz": "Familienkonzert aus der Reihe „Dodo und Tatz“ im Musikverein.", "wann": "Fr, 16 Uhr", "wo": "Musikverein, 1. Bezirk", "alter": "bis 3 Jahre", "veranstalter": "Musikverein Wien" },
+    { "kategorie": "Theater", "titel": "Wirrum Warrum Wunderglocke", "satz": "Musiktheater für Kinder in der Kulturgarage Seestadt.", "wann": "Fr, 16 Uhr", "wo": "Kulturgarage Seestadt, 22. Bezirk", "alter": "4–10 Jahre", "preis": "VVK 7,50 €", "veranstalter": "Kulturgarage Seestadt" }
+  ]
+}
