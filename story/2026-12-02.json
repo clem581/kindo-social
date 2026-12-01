@@ -1,0 +1,10 @@
+{
+  "datum": "2026-12-02",
+  "tipps": [
+    { "kategorie": "Feste", "titel": "Markt am Hauptbahnhof", "satz": "Weihnachtsmarkt am Vorplatz Nord.", "wann": "Mi, 14 Uhr", "wo": "Favoriten, 10. Bezirk", "alter": "alle Alter", "preis": "gratis", "link": "https://www.kindo.at/veranstaltungen/1402379" },
+    { "kategorie": "Lesen", "titel": "Vorlesen mit Hund", "satz": "Therapiehund streicheln, ihm vorlesen.", "wann": "Mi, 14 Uhr", "wo": "Meidling, 12. Bezirk", "alter": "alle Alter", "link": "https://www.kindo.at/veranstaltungen/1221167" },
+    { "kategorie": "Tanzen", "titel": "Spaß am Tanzen", "satz": "Kostenloser Tanzkurs im Studio Fantasia.", "wann": "Mi, ab 15 Uhr", "wo": "Donaustadt, 22. Bezirk", "alter": "6–13 Jahre", "preis": "gratis", "link": "https://www.kindo.at/veranstaltungen/594841" },
+    { "kategorie": "Theater", "titel": "Kasperl & Strolchi", "satz": "Kasperltheater im Shopping Center Nord.", "wann": "Mi, 16 Uhr", "wo": "Floridsdorf, 21. Bezirk", "alter": "3–8 Jahre", "link": "https://www.kindo.at/veranstaltungen/307531" },
+    { "kategorie": "Draußen", "titel": "RausZeit", "satz": "Familienyoga im Freien in der Schulgasse.", "wann": "Mi, 16:30 Uhr", "wo": "Währing, 18. Bezirk", "alter": "4–12 Jahre", "preis": "gratis", "link": "https://www.kindo.at/veranstaltungen/265548" }
+  ]
+}
