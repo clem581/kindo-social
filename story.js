@@ -47,13 +47,14 @@ function storyFolie(s, nr) {
   const letzte = nr === s.tipps.length - 1;
   const fuss = letzte ? 'Zu den Tipps: Link in der Bio' : `Weiter zu Tipp ${nr + 2}`;
   // Oben und unten je rund 250 px frei: dort liegen in Instagram Profilbild, Balken und Antwortfeld
-  return `<div id="folie" style="width: ${B}px; height: ${SH}px; box-sizing: border-box; padding: 250px 84px 290px; background: ${grund}; display: flex; flex-direction: column; gap: 40px; font-family: 'Nunito', sans-serif; color: ${INK}; overflow: hidden">
+  return `<div id="folie" style="width: ${B}px; height: ${SH}px; box-sizing: border-box; padding: 250px 84px 290px; background: ${grund}; display: flex; flex-direction: column; gap: 30px; font-family: 'Nunito', sans-serif; color: ${INK}; overflow: hidden">
 <div style="display: flex; justify-content: space-between; align-items: center">${logo(true)}
 <div style="transform: rotate(4deg); background: ${grund === '#ffc93c' ? '#ffffff' : '#ffc93c'}; border: 6px solid ${INK}; border-radius: 28px; padding: 18px 32px 12px; box-shadow: 10px 12px 0 rgba(0,0,0,.16); font-family: 'Baloo 2', sans-serif; font-weight: 800; font-size: 46px; line-height: 1">${d.getUTCDate()}. ${MONAT[d.getUTCMonth()]}</div></div>
 <h1 style="margin: 0; font-family: 'Baloo 2', sans-serif; font-weight: 800; font-size: 104px; line-height: .95; letter-spacing: -3px; color: ${schrift}">${ANZAHL} Tipps für ${wt}</h1>
 ${balken(s.tipps, nr)}
 ${tippKarte(s.tipps[nr], nr + 1)}
-<div style="display: flex; justify-content: center; align-items: center; gap: 14px; font-weight: 900; font-size: 40px; color: ${schrift}"><span>${esc(fuss)}</span>${pfeil(44, 2.8).replace(`stroke="${INK}"`, `stroke="${schrift}"`)}</div></div>`;
+<div style="display: flex; justify-content: center; align-items: center; gap: 14px; font-weight: 900; font-size: 40px; color: ${schrift}"><span>${esc(fuss)}</span>${pfeil(44, 2.8).replace(`stroke="${INK}"`, `stroke="${schrift}"`)}</div>
+${letzte ? '' : `<div style="align-self: center; margin-top: -6px; background: #ffffff; border: 4px solid ${INK}; border-radius: 999px; padding: 10px 28px 6px; box-shadow: 6px 8px 0 rgba(0,0,0,.16); font-weight: 900; font-size: 32px; line-height: 1">Link zur Veranstaltung in der Bio</div>`}</div>`;
 }
 
 function pruefen(s) {

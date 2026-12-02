@@ -12,11 +12,11 @@ test('Story nennt Wochentag und Datum, nie heute oder morgen (gilt am Vorabend u
   assert.doesNotMatch(html, /heute|morgen/i);
 });
 
-test('Balken zeigt, welcher der 5 Tipps gerade dran ist; erst das letzte Bild verweist auf die Bio', () => {
+test('Balken zeigt, welcher der 5 Tipps gerade dran ist; jedes Bild verweist auf die Bio', () => {
   assert.match(storyFolie(s, 2), /aria-label="Tipp 3 von 5"/);
   assert.match(storyFolie(s, 2), /Weiter zu Tipp 4/);
+  for (let i = 0; i < 4; i++) assert.match(storyFolie(s, i), /Link zur Veranstaltung in der Bio/);
   assert.match(storyFolie(s, 4), /Link in der Bio/);
-  assert.doesNotMatch(storyFolie(s, 0), /Link in der Bio/);
 });
 
 test('Genau 5 Tipps, jeder Link eine Veranstaltung auf kindo.at (Ziel von kindo.at/story)', () => {
