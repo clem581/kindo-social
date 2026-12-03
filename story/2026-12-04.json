@@ -1,0 +1,10 @@
+{
+  "datum": "2026-12-04",
+  "tipps": [
+    { "kategorie": "Feste", "titel": "Der Nikolo kommt nach Mauer", "satz": "Kinder treffen den Nikolo in Liesing.", "wann": "Fr, 14 Uhr", "wo": "Mauer, 23. Bezirk", "alter": "bis 12 Jahre", "preis": "gratis", "link": "https://www.kindo.at/veranstaltungen/1027309" },
+    { "kategorie": "Theater", "titel": "Waldrapp", "satz": "Ein Tanzstück, das von bedrohten Zugvögeln erzählt.", "wann": "Fr, 14 Uhr", "wo": "Cape 10, 10. Bezirk", "alter": "4–8 Jahre", "preis": "VVK 7,50 €", "link": "https://www.kindo.at/veranstaltungen/329014" },
+    { "kategorie": "Lesen", "titel": "Nikola kommt in unser Haus!", "satz": "Lesung in der Bücherei Seestadt Aspern.", "wann": "Fr, 15 Uhr", "wo": "Seestadt, 22. Bezirk", "alter": "ab 4 Jahren", "preis": "gratis", "link": "https://www.kindo.at/veranstaltungen/515551" },
+    { "kategorie": "Basteln", "titel": "Wissenschafts-Werkstatt", "satz": "Kinder experimentieren beim Verein ScienceCenter-Netzwerk.", "wann": "Fr, 15 Uhr", "wo": "Margareten, 5. Bezirk", "alter": "8–13 Jahre", "preis": "gratis", "link": "https://www.kindo.at/veranstaltungen/1091295" },
+    { "kategorie": "Kino", "titel": "Asterix und das Königreich Nubien", "satz": "Family Fun Friday: ein Kinderfilm für die ganze Familie.", "wann": "Fr, 16 Uhr", "wo": "Apollo Kino, 6. Bezirk", "alter": "3–10 Jahre", "link": "https://www.kindo.at/veranstaltungen/1234300" }
+  ]
+}
