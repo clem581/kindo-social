@@ -1,0 +1,10 @@
+{
+  "datum": "2026-12-05",
+  "tipps": [
+    { "kategorie": "Feste", "titel": "Weihnachtsmarkt Hirschstetten", "satz": "Markt und Ausstellung in den Blumengärten.", "wann": "Sa, ab 10 Uhr", "wo": "Blumengärten, 22. Bezirk", "alter": "alle Alter", "preis": "gratis", "link": "https://www.kindo.at/veranstaltungen/1046991" },
+    { "kategorie": "Museum", "titel": "Strom – Teilchen auf Reisen", "satz": "Eine Führung im Technischen Museum rund um Strom.", "wann": "Sa, 12:30 Uhr", "wo": "Technisches Museum, 14. Bezirk", "alter": "7–12 Jahre", "preis": "6,50 €", "link": "https://www.kindo.at/veranstaltungen/1245997" },
+    { "kategorie": "Tanzen", "titel": "Boogie Club mit Nikolo", "satz": "Familien-Disko in der Superbude – mit Nikolo.", "wann": "Sa, 14 Uhr", "wo": "Superbude, 2. Bezirk", "alter": "1–6 Jahre", "preis": "7 €", "link": "https://www.kindo.at/veranstaltungen/1091326" },
+    { "kategorie": "Theater", "titel": "Kraut und Rüben", "satz": "Kindertheater im Theater Olé.", "wann": "Sa, 15 Uhr", "wo": "Theater Olé, 3. Bezirk", "alter": "4–13 Jahre", "preis": "Kinder 10 €", "link": "https://www.kindo.at/veranstaltungen/1091347" },
+    { "kategorie": "Kino", "titel": "Aufregung um Weihnachten", "satz": "Ein Kinderfilm im Metrokino des Filmarchiv Austria.", "wann": "Sa, 16 Uhr", "wo": "Metrokino, 1. Bezirk", "alter": "6–13 Jahre", "preis": "Kinder 6 €", "link": "https://www.kindo.at/veranstaltungen/1091352" }
+  ]
+}
