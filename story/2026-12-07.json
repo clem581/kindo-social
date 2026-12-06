@@ -1,0 +1,53 @@
+{
+  "datum": "2026-12-07",
+  "tipps": [
+    {
+      "kategorie": "Feste",
+      "titel": "Christkindlmarkt",
+      "satz": "Weihnachtsmarkt vor dem Rathaus, auch für Familien.",
+      "wann": "Mo, ab 10 Uhr",
+      "wo": "Rathausplatz, 1. Bezirk",
+      "alter": "alle Alter",
+      "preis": "gratis",
+      "link": "https://www.kindo.at/veranstaltungen/1152291"
+    },
+    {
+      "kategorie": "Basteln",
+      "titel": "Advent-Kreativwerkstatt",
+      "satz": "Basteln im Advent für Kinder und Familien.",
+      "wann": "Mo, 15 Uhr",
+      "wo": "Recycling-Kosmos, 16. Bezirk",
+      "alter": "3–13 Jahre",
+      "preis": "10 €",
+      "link": "https://www.kindo.at/veranstaltungen/1091383"
+    },
+    {
+      "kategorie": "Museum",
+      "titel": "Winter im Mikroskop",
+      "satz": "Naturobjekte aus dem Winter unterm Mikroskop.",
+      "wann": "Mo, 15:30 Uhr",
+      "wo": "NHM Wien, 1. Bezirk",
+      "alter": "3–12 Jahre",
+      "link": "https://www.kindo.at/veranstaltungen/930125"
+    },
+    {
+      "kategorie": "Musik",
+      "titel": "Lichterkinder live",
+      "satz": "Kinderkonzert: die Millionen Sterne Tour.",
+      "wann": "Mo, 15:30 Uhr",
+      "wo": "Gasometer, 11. Bezirk",
+      "alter": "3–14 Jahre",
+      "link": "https://www.kindo.at/veranstaltungen/116261"
+    },
+    {
+      "kategorie": "Tanzen",
+      "titel": "Irish Dance schnuppern",
+      "satz": "Kostenlose Schnupperstunde für Kinder.",
+      "wann": "Mo, 17:30 Uhr",
+      "wo": "Liesing, 23. Bezirk",
+      "alter": "6–13 Jahre",
+      "preis": "gratis",
+      "link": "https://www.kindo.at/veranstaltungen/1091394"
+    }
+  ]
+}
