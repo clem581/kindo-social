@@ -1,0 +1,12 @@
+{
+  "art": "kurse",
+  "datum": "7. – 13.12.",
+  "tipps": [
+    { "start": "2026-12-07", "kategorie": "Sport", "titel": "Fußballkurs für die Volksschule", "satz": "Spielerisch Fußball lernen und gemeinsam Spaß haben, 4 Einheiten.", "wann": "ab Mo 7.12., 18:30 Uhr", "wo": "aspern Seestadt, 22. Bezirk", "alter": "3.–4. Klasse Volksschule", "veranstalter": "aspern Seestadt" },
+    { "start": "2026-12-09", "kategorie": "Schwimmen", "titel": "Wasserplausch für Kleinkinder", "satz": "Schwimmkurs für Kleinkinder mit Begleitperson, 10 Einheiten, mittwochs.", "wann": "ab Mi 9.12., 10:30 Uhr", "wo": "Therme Wien, 10. Bezirk", "alter": "ab 12–14 Monaten", "preis": "175 € + Eintritt", "veranstalter": "Therme Wien" },
+    { "start": "2026-12-09", "kategorie": "Musik", "titel": "Musikentdecker", "satz": "Musik mit dem ganzen Körper erleben und gemeinsam singen, 5 Einheiten.", "wann": "ab Mi 9.12., 15:30 Uhr", "wo": "Meditationsraum, 22. Bezirk", "alter": "3–6 Jahre", "veranstalter": "Meditationsraum" },
+    { "start": "2026-12-10", "kategorie": "Schwimmen", "titel": "Babywasserplausch 2", "satz": "Fortgeschrittenenkurs für Babys im Wasser, 10 Einheiten, donnerstags.", "wann": "ab Do 10.12., 14:30 Uhr", "wo": "Amalienbad, 10. Bezirk", "alter": "ab 6 Monaten", "preis": "150 €", "veranstalter": "Amalienbad" },
+    { "start": "2026-12-10", "kategorie": "Sport", "titel": "Kletter-Grundkurs für Jugendliche", "satz": "Die Grundlagen des Sicherns und Kletterns lernen, 8 Einheiten.", "wann": "ab Do 10.12., 17:00 Uhr", "wo": "Kletterhalle Wien, 22. Bezirk", "alter": "15–18 Jahre", "preis": "235 €", "veranstalter": "Kletterhalle Wien" },
+    { "start": "2026-12-11", "kategorie": "Museum", "titel": "Scratch Lab im mumok", "satz": "Programmieren mit Scratch im Museum, 5 Einheiten, freitags.", "wann": "ab Fr 11.12., 16:00 Uhr", "wo": "mumok, 7. Bezirk", "alter": "8–12 Jahre", "preis": "240 €", "veranstalter": "mumok" }
+  ]
+}
