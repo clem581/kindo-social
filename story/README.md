@@ -1,23 +1,23 @@
-# 5 Tipps für Montag – 7.12.
+# 5 Tipps für Dienstag – 8.12.
 
-![Tipp 1: Christkindlmarkt](2026-12-07/01.png)
+![Tipp 1: Poldis Bastelwerkstatt](2026-12-08/01.png)
 
-**1. Christkindlmarkt:** https://www.kindo.at/veranstaltungen/1152291
+**1. Poldis Bastelwerkstatt:** https://www.kindo.at/veranstaltungen/307596
 
-![Tipp 2: Advent-Kreativwerkstatt](2026-12-07/02.png)
+![Tipp 2: Tiere und Pflanzen im Winter](2026-12-08/02.png)
 
-**2. Advent-Kreativwerkstatt:** https://www.kindo.at/veranstaltungen/1091383
+**2. Tiere und Pflanzen im Winter:** https://www.kindo.at/veranstaltungen/1080207
 
-![Tipp 3: Winter im Mikroskop](2026-12-07/03.png)
+![Tipp 3: Afrika Christmas Wien](2026-12-08/03.png)
 
-**3. Winter im Mikroskop:** https://www.kindo.at/veranstaltungen/930125
+**3. Afrika Christmas Wien:** https://www.kindo.at/veranstaltungen/1081363
 
-![Tipp 4: Lichterkinder live](2026-12-07/04.png)
+![Tipp 4: Nikolo in Wien](2026-12-08/04.png)
 
-**4. Lichterkinder live:** https://www.kindo.at/veranstaltungen/116261
+**4. Nikolo in Wien:** https://www.kindo.at/veranstaltungen/225206
 
-![Tipp 5: Irish Dance schnuppern](2026-12-07/05.png)
+![Tipp 5: Wintergeschichten aus dem Hut](2026-12-08/05.png)
 
-**5. Irish Dance schnuppern:** https://www.kindo.at/veranstaltungen/1091394
+**5. Wintergeschichten aus dem Hut:** https://www.kindo.at/veranstaltungen/1091412
 
 Die Storys werden am Vortag automatisch gepostet. Der Bio-Link kindo.at/story führt danach auf Tipp 1.
