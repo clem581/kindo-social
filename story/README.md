@@ -1,23 +1,23 @@
-# 5 Tipps für Dienstag – 8.12.
+# 5 Tipps für Donnerstag – 10.12.
 
-![Tipp 1: Poldis Bastelwerkstatt](2026-12-08/01.png)
+![Tipp 1: Weihnachtsdorf an der Uni](2026-12-10/01.png)
 
-**1. Poldis Bastelwerkstatt:** https://www.kindo.at/veranstaltungen/307596
+**1. Weihnachtsdorf an der Uni:** https://www.kindo.at/veranstaltungen/1152358
 
-![Tipp 2: Tiere und Pflanzen im Winter](2026-12-08/02.png)
+![Tipp 2: Kasperl am Hauptbahnhof](2026-12-10/02.png)
 
-**2. Tiere und Pflanzen im Winter:** https://www.kindo.at/veranstaltungen/1080207
+**2. Kasperl am Hauptbahnhof:** https://www.kindo.at/veranstaltungen/299629
 
-![Tipp 3: Afrika Christmas Wien](2026-12-08/03.png)
+![Tipp 3: Kinderturnen Gymnathlon](2026-12-10/03.png)
 
-**3. Afrika Christmas Wien:** https://www.kindo.at/veranstaltungen/1081363
+**3. Kinderturnen Gymnathlon:** https://www.kindo.at/veranstaltungen/1091418
 
-![Tipp 4: Nikolo in Wien](2026-12-08/04.png)
+![Tipp 4: Geschichtenzeit](2026-12-10/04.png)
 
-**4. Nikolo in Wien:** https://www.kindo.at/veranstaltungen/225206
+**4. Geschichtenzeit:** https://www.kindo.at/veranstaltungen/6268
 
-![Tipp 5: Wintergeschichten aus dem Hut](2026-12-08/05.png)
+![Tipp 5: Wo die wilde Wäsche wächst](2026-12-10/05.png)
 
-**5. Wintergeschichten aus dem Hut:** https://www.kindo.at/veranstaltungen/1091412
+**5. Wo die wilde Wäsche wächst:** https://www.kindo.at/veranstaltungen/1396237
 
 Die Storys werden am Vortag automatisch gepostet. Der Bio-Link kindo.at/story führt danach auf Tipp 1.
