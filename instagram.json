@@ -573,5 +573,45 @@
     "instagram": "jewishmuseumvienna",
     "quelle": "https://www.jmw.at",
     "geprueft": "2026-12-04"
+  },
+  "Wiener Eislauf-Verein": {
+    "instagram": "wienereislaufverein",
+    "quelle": "https://www.wev1867.at",
+    "geprueft": "2026-12-09"
+  },
+  "Family Fun Kinderspielpark": {
+    "instagram": "familyfun_wien",
+    "quelle": "https://www.familyfun.at",
+    "geprueft": "2026-12-09"
+  },
+  "Märchenbühne der Apfelbaum": {
+    "instagram": null,
+    "quelle": "https://www.maerchenbuehne.at",
+    "geprueft": "2026-12-09"
+  },
+  "ZOOM Kindermuseum": {
+    "instagram": "zoomkindermuseum",
+    "quelle": "https://www.kindermuseum.at",
+    "geprueft": "2026-12-09"
+  },
+  "Schmetterlinghaus": {
+    "instagram": null,
+    "quelle": "https://www.schmetterlinghaus.at",
+    "geprueft": "2026-12-09"
+  },
+  "Landgut Wien Cobenzl": {
+    "instagram": null,
+    "quelle": "https://www.landgutcobenzl.at",
+    "geprueft": "2026-12-09"
+  },
+  "Kletterhalle Marswiese": {
+    "instagram": "sportzentrummarswiese",
+    "quelle": "https://marswiese.at/kletterhalle/",
+    "geprueft": "2026-12-09"
+  },
+  "Lauserpause Kindercafé": {
+    "instagram": "lauserpause",
+    "quelle": "https://www.lauserpause.at",
+    "geprueft": "2026-12-09"
   }
 }
