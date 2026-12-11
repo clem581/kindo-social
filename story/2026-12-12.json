@@ -1,0 +1,10 @@
+{
+  "datum": "2026-12-12",
+  "tipps": [
+    { "kategorie": "Feste", "titel": "Altwiener Christkindlmarkt", "satz": "Weihnachtsmarkt auf der Freyung für Kinder und Familien.", "wann": "Sa, ab 10 Uhr", "wo": "Freyung, 1. Bezirk", "alter": "alle Alter", "preis": "gratis", "link": "https://www.kindo.at/veranstaltungen/1152243" },
+    { "kategorie": "Musik", "titel": "Klassik Cool! Frau Holle", "satz": "Mitmachkonzert für Kinder im Bezirksmuseum Floridsdorf.", "wann": "Sa, 10:30 Uhr", "wo": "Bezirksmuseum, 21. Bezirk", "alter": "2–8 Jahre", "preis": "15 €", "link": "https://www.kindo.at/veranstaltungen/1150330", "verifiziert": "Klassik Cool! Frau Holle" },
+    { "kategorie": "Basteln", "titel": "Kinder Kritzel Raum", "satz": "Wände, Böden und Gegenstände werden zur Leinwand.", "wann": "Sa, 13 Uhr", "wo": "Semmelweisklinik, 18. Bezirk", "alter": "3–12 Jahre", "preis": "Spende 5–20 €", "link": "https://www.kindo.at/veranstaltungen/1493817", "verifiziert": "Wintervaganza Kinder Kritzel Raum" },
+    { "kategorie": "Museum", "titel": "Mini MAK: Architekturbaustelle", "satz": "Mitmachen für Kinder und Familien im MAK.", "wann": "Sa, 14 Uhr", "wo": "MAK, 1. Bezirk", "alter": "alle Alter", "preis": "gratis", "link": "https://www.kindo.at/veranstaltungen/968431" },
+    { "kategorie": "Theater", "titel": "Spiel der Entscheidungen", "satz": "Theaterworkshop für Kinder von 7 bis 12 im DAS MARGARETEN.", "wann": "Sa, 15–17 Uhr", "wo": "DAS MARGARETEN, 5. Bezirk", "alter": "7–12 Jahre", "preis": "35 €", "link": "https://www.kindo.at/veranstaltungen/1276649", "verifiziert": "Theaterworkshop · Samstag, 12. Dezember · 15 bis 17 Uhr · 35€" }
+  ]
+}
