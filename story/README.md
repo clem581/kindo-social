@@ -1,23 +1,23 @@
-# 5 Tipps für Samstag – 12.12.
+# 5 Tipps für Sonntag – 13.12.
 
-![Tipp 1: Altwiener Christkindlmarkt](2026-12-12/01.png)
+![Tipp 1: Weihnachtsmarkt Schönbrunn](2026-12-13/01.png)
 
-**1. Altwiener Christkindlmarkt:** https://www.kindo.at/veranstaltungen/1152243
+**1. Weihnachtsmarkt Schönbrunn:** https://www.kindo.at/veranstaltungen/1152329
 
-![Tipp 2: Klassik Cool! Frau Holle](2026-12-12/02.png)
+![Tipp 2: Zuckerfee & Sternenstaub](2026-12-13/02.png)
 
-**2. Klassik Cool! Frau Holle:** https://www.kindo.at/veranstaltungen/1150330
+**2. Zuckerfee & Sternenstaub:** https://www.kindo.at/veranstaltungen/864649
 
-![Tipp 3: Kinder Kritzel Raum](2026-12-12/03.png)
+![Tipp 3: Sonne am Sonntag](2026-12-13/03.png)
 
-**3. Kinder Kritzel Raum:** https://www.kindo.at/veranstaltungen/1493817
+**3. Sonne am Sonntag:** https://www.kindo.at/veranstaltungen/1060011
 
-![Tipp 4: Mini MAK: Architekturbaustelle](2026-12-12/04.png)
+![Tipp 4: Zwei Schniefen im Schnee](2026-12-13/04.png)
 
-**4. Mini MAK: Architekturbaustelle:** https://www.kindo.at/veranstaltungen/968431
+**4. Zwei Schniefen im Schnee:** https://www.kindo.at/veranstaltungen/264674
 
-![Tipp 5: Spiel der Entscheidungen](2026-12-12/05.png)
+![Tipp 5: Elsa und der große Bär](2026-12-13/05.png)
 
-**5. Spiel der Entscheidungen:** https://www.kindo.at/veranstaltungen/1276649
+**5. Elsa und der große Bär:** https://www.kindo.at/veranstaltungen/1091373
 
 Die Storys werden am Vortag automatisch gepostet. Der Bio-Link kindo.at/story führt danach auf Tipp 1.
