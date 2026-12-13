@@ -1,0 +1,13 @@
+{
+  "art": "kurse",
+  "datum": "14. – 20.12.",
+  "tipps": [
+    { "start": "2026-12-14", "kategorie": "Sport", "titel": "Pikler-SpielRaum für 14–24 Monate", "satz": "Spielraum für Kleinkinder mit Mama oder Papa, sieben Termine, montags.", "wann": "ab Mo 14.12., 9:30 Uhr", "wo": "Pikler-SpielRaum, 16. Bezirk", "alter": "14–24 Monate", "preis": "175 €", "veranstalter": "Pikler-SpielRaum" },
+    { "start": "2026-12-14", "kategorie": "Schwimmen", "titel": "Baby- und Kleinkinderschwimmen", "satz": "Anfängerkurs im Wasser mit einer Vertrauensperson, 10 Einheiten.", "wann": "ab Mo 14.12., 11:00 Uhr", "wo": "Therme Wien, 10. Bezirk", "alter": "bis 5 Jahre", "preis": "169 € + Eintritt", "veranstalter": "Therme Wien, Becken der Stille" },
+    { "start": "2026-12-14", "kategorie": "Schwimmen", "titel": "Kinderschwimmkurs Technik 1", "satz": "Der erste Technikkurs fürs Schwimmen, 10 Einheiten, montags.", "wann": "ab Mo 14.12., 17:10 Uhr", "wo": "Therme Wien, 10. Bezirk", "alter": "4–8 Jahre", "preis": "175 € + Eintritt", "veranstalter": "Therme Wien" },
+    { "start": "2026-12-15", "kategorie": "Basteln", "titel": "Farbenspielerei", "satz": "Sinnesspiel mit Farben, mit Begleitung, 5 Einheiten, dienstags.", "wann": "ab Di 15.12., 11:00 Uhr", "wo": "Spielringel, 18. Bezirk", "alter": "1–2,5 Jahre", "preis": "99 €", "veranstalter": "Spielringel" },
+    { "start": "2026-12-15", "kategorie": "Sport", "titel": "Fußballkurs für Mädchen", "satz": "Spielerisch Fußball lernen und gemeinsam Spaß haben, 5 Einheiten.", "wann": "ab Di 15.12., 17:30 Uhr", "wo": "aspern Seestadt, 22. Bezirk", "alter": "3–12 Jahre", "veranstalter": "aspern Seestadt" },
+    { "start": "2026-12-17", "kategorie": "Musik", "titel": "MiniSeestimmen – Kinderchor", "satz": "Spielerisch die eigene Stimme entdecken und gemeinsam singen, 5 Einheiten.", "wann": "ab Do 17.12., 16:00 Uhr", "wo": "Medienraum Seestadt, 22. Bezirk", "alter": "6–10 Jahre", "veranstalter": "Medienraum" },
+    { "start": "2026-12-17", "kategorie": "Sport", "titel": "Zirkuskünste", "satz": "Semesterkurs mit 14 Einheiten à 90 Minuten, donnerstags.", "wann": "ab Do 17.12., 17:20 Uhr", "wo": "Bildungsgrätzl Mariahilf, 6. Bezirk", "alter": "10–13 Jahre", "preis": "240 €", "veranstalter": "Turnhalle im Bildungsgrätzl Mariahilf" }
+  ]
+}
