@@ -1,0 +1,10 @@
+{
+  "datum": "2026-12-15",
+  "tipps": [
+    { "kategorie": "Feste", "titel": "Wintermarkt am Riesenradplatz", "satz": "Winterliches Festival im Prater für Familien.", "wann": "Di, ab 12 Uhr", "wo": "Prater, 2. Bezirk", "alter": "alle Alter", "preis": "gratis", "link": "https://www.kindo.at/veranstaltungen/1330216" },
+    { "kategorie": "Theater", "titel": "Kasperl in der BahnhofCity", "satz": "Kasperltheater für Kinder und Familien am Westbahnhof.", "wann": "Di, 15 & 16 Uhr", "wo": "Westbahnhof, 15. Bezirk", "alter": "alle Alter", "link": "https://www.kindo.at/veranstaltungen/299638" },
+    { "kategorie": "Tanzen", "titel": "Elfentanz", "satz": "Kostenloses Tanzangebot für Kinder bei DoDo Dance.", "wann": "Di, 15 Uhr", "wo": "Spittelau, 9. Bezirk", "alter": "3–6 Jahre", "preis": "gratis", "link": "https://www.kindo.at/veranstaltungen/1091197" },
+    { "kategorie": "Lesen", "titel": "Bilderbuchkino mit Paul", "satz": "Paul erzählt Bilderbuchgeschichten in der Bücherei.", "wann": "Di, 16 Uhr", "wo": "Margareten, 5. Bezirk", "alter": "0–12 Jahre", "link": "https://www.kindo.at/veranstaltungen/67560" },
+    { "kategorie": "Basteln", "titel": "Weihnachtszauber und Origami", "satz": "Kostenloser Origami-Workshop zur Weihnachtszeit am Rennweg.", "wann": "Di, 16 Uhr", "wo": "TU Transformer, 3. Bezirk", "alter": "8–13 Jahre", "preis": "gratis", "link": "https://www.kindo.at/veranstaltungen/1090699" }
+  ]
+}
