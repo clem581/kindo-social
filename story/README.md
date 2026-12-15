@@ -1,23 +1,23 @@
-# 5 Tipps für Dienstag – 15.12.
+# 5 Tipps für Mittwoch – 16.12.
 
-![Tipp 1: Wintermarkt am Riesenradplatz](2026-12-15/01.png)
+![Tipp 1: Markt am Spittelberg](2026-12-16/01.png)
 
-**1. Wintermarkt am Riesenradplatz:** https://www.kindo.at/veranstaltungen/1330216
+**1. Markt am Spittelberg:** https://www.kindo.at/veranstaltungen/1330293
 
-![Tipp 2: Kasperl in der BahnhofCity](2026-12-15/02.png)
+![Tipp 2: Weihnacht im Winterwald](2026-12-16/02.png)
 
-**2. Kasperl in der BahnhofCity:** https://www.kindo.at/veranstaltungen/299638
+**2. Weihnacht im Winterwald:** https://www.kindo.at/veranstaltungen/6488
 
-![Tipp 3: Elfentanz](2026-12-15/03.png)
+![Tipp 3: Familienyoga](2026-12-16/03.png)
 
-**3. Elfentanz:** https://www.kindo.at/veranstaltungen/1091197
+**3. Familienyoga:** https://www.kindo.at/veranstaltungen/928259
 
-![Tipp 4: Bilderbuchkino mit Paul](2026-12-15/04.png)
+![Tipp 4: Imperial Lights](2026-12-16/04.png)
 
-**4. Bilderbuchkino mit Paul:** https://www.kindo.at/veranstaltungen/67560
+**4. Imperial Lights:** https://www.kindo.at/veranstaltungen/1522041
 
-![Tipp 5: Weihnachtszauber und Origami](2026-12-15/05.png)
+![Tipp 5: Bilderbuchkino & Punsch](2026-12-16/05.png)
 
-**5. Weihnachtszauber und Origami:** https://www.kindo.at/veranstaltungen/1090699
+**5. Bilderbuchkino & Punsch:** https://www.kindo.at/veranstaltungen/1059990
 
 Die Storys werden am Vortag automatisch gepostet. Der Bio-Link kindo.at/story führt danach auf Tipp 1.
