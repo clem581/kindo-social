@@ -1,0 +1,10 @@
+{
+  "datum": "2026-12-17",
+  "tipps": [
+    { "kategorie": "Feste", "titel": "Art Advent am Karlsplatz", "satz": "Adventmarkt mit Kunst und Handwerk.", "wann": "Do, 12 Uhr", "wo": "Resselpark, 4. Bezirk", "alter": "alle Alter", "preis": "gratis", "link": "https://www.kindo.at/veranstaltungen/1330187" },
+    { "kategorie": "Lesen", "titel": "Vorlesen auf Französisch", "satz": "In der Bücherei, auch auf Deutsch.", "wann": "Do, 16 Uhr", "wo": "Hietzing, 13. Bezirk", "alter": "0–12 Jahre", "link": "https://www.kindo.at/veranstaltungen/838394" },
+    { "kategorie": "Sport", "titel": "Voltigieren St. Stephan", "satz": "Voltigieren zum Mitmachen für Kinder.", "wann": "Do, 16:30 Uhr", "wo": "Donaustadt, 22. Bezirk", "alter": "8–13 Jahre", "preis": "9 €", "link": "https://www.kindo.at/veranstaltungen/1091288" },
+    { "kategorie": "Theater", "titel": "Kasperl im Auhof Center", "satz": "Der verschwundene Weihnachtsbaum.", "wann": "Do, 17 Uhr", "wo": "Auhof Center, 14. Bezirk", "alter": "3–8 Jahre", "preis": "gratis", "link": "https://www.kindo.at/veranstaltungen/1422579" },
+    { "kategorie": "Draußen", "titel": "Klanglicht im Park", "satz": "Rundgang mit Licht und Klang am Abend.", "wann": "Do, 18 Uhr", "wo": "Belvedere, 3. Bezirk", "alter": "alle Alter", "preis": "Kinder 9,90 €", "link": "https://www.kindo.at/veranstaltungen/1493766" }
+  ]
+}
