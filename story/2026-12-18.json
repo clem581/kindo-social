@@ -1,0 +1,10 @@
+{
+  "datum": "2026-12-18",
+  "tipps": [
+    { "kategorie": "Feste", "titel": "Wiener Linien Adventmarkt", "satz": "Weihnachtsmarkt bei der Remise in Wien-Landstraße.", "wann": "Fr, ab 14 Uhr", "wo": "Remise, 3. Bezirk", "alter": "alle Alter", "preis": "gratis", "link": "https://www.kindo.at/veranstaltungen/1468338" },
+    { "kategorie": "Feste", "titel": "Hollis Grätzltour", "satz": "Spiel- und Show-Nachmittag für Kinder in Favoriten.", "wann": "Fr, 15 Uhr", "wo": "VHS PAHO, 10. Bezirk", "alter": "bis 12 Jahre", "preis": "gratis", "link": "https://www.kindo.at/veranstaltungen/1276641" },
+    { "kategorie": "Basteln", "titel": "Atelier im Dom Museum", "satz": "Kreativer Workshop für Kinder und Familien.", "wann": "Fr, 15 Uhr", "wo": "Dom Museum, 1. Bezirk", "alter": "3–12 Jahre", "preis": "Kinder 8 €", "link": "https://www.kindo.at/veranstaltungen/1059980" },
+    { "kategorie": "Musik", "titel": "Neue Advent- und Weihnachtslieder", "satz": "Kinderkonzert im Kabarett Niedermair.", "wann": "Fr, 16 Uhr", "wo": "Niedermair, 8. Bezirk", "alter": "ab 3 Jahren", "preis": "14 €", "link": "https://www.kindo.at/veranstaltungen/1997" },
+    { "kategorie": "Theater", "titel": "Kasperl im Riverside", "satz": "Kasperltheater: Der verschwundene Weihnachtsbaum.", "wann": "Fr, 17 Uhr", "wo": "Riverside, 23. Bezirk", "alter": "3–8 Jahre", "preis": "gratis", "link": "https://www.kindo.at/veranstaltungen/1422582" }
+  ]
+}
