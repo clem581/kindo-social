@@ -1,7 +1,87 @@
 {
   "text": "Was machen wir am Wochenende? 18 Tipps fürs Wochenende in Wien mit Kindern 🎄 Einfach durchwischen!\n\nSamstag, 19. Dezember\n📮 Weihnachtspostamt Stadthalle (15.) – 10 Uhr, gratis, 0–12 J.\n🚂 Winterexpress im Technischen Museum (14.) – 10 Uhr, 2 €, 2–12 J.\n✂️ Weihnachtswerkstatt Stadtbox (22.) – 10 Uhr, gratis, 3–12 J.\n🏛️ Kennst du das Falkodil vom Nil? (1.) – 10:30 Uhr, 5,50 €, 3–6 J.\n🎨 Musterwerkstatt Wien Museum (4.) – 11 Uhr, gratis, ab 8 J.\n🎶 Erfreulich bläulich, Musikverein (1.) – 11, 13 & 15 Uhr, 3–6 J.\n🎭 Die verflixte Weihnachtswichtelei! (7.) – 11 & 14 Uhr, 10 €, ab 3 J.\n❄️ Schneekugel-Fabrik, Kunsthalle (7.) – 11 Uhr, Kinder 5 €, 6–10 J.\n🎬 Mary Poppins, Gartenbaukino (1.) – 12 Uhr, 10 €, 6–12 J.\n🏛️ Familienführung im Parlament (1.) – 14 Uhr, gratis, 5–8 J.\n🎭 Praterkasperl: Der Wunschzettel (2.) – 15 & 16 Uhr, 5,90 €, 3–10 J.\n🎤 Winterzauber: Mitmach-Musical (10.) – 15 Uhr, gratis, 3–10 J.\n✨ Imperial Lights, Schönbrunn (13.) – 16:30 Uhr, Kinder 14–16 €\n\nSonntag, 20. Dezember\n🎄 Adventbasteln im Heeresgeschichtlichen Museum (3.) – 10 Uhr, Kinder gratis\n🎶 Geheimmission Zauberflöte, Staatsoper (1.) – 11 Uhr, ab 6 J.\n🎵 Wenn es Winter wird (6.) – 13 Uhr, ab 4 J.\n☀️ Sonne am Sonntag, Sternwarte (16.) – 14 Uhr, gratis\n🐘 Kinder-Adventführung im Tiergarten (13.) – 14:30 Uhr, Führung gratis, 3–12 J.\n\nAußerdem: Weihnachtsdorf am Uni-Campus (9.), Wintermarkt am Riesenradplatz (2.) und der Christkindlmarkt am Rathausplatz (1.).\n\nViele weitere Termine fürs Wochenende findet ihr auf kindo.at – Link in der Bio.\n\nMit dabei: @wiener_stadthalle @technischesmuseumwien @wienxtra @nationalbibliothek @wienmuseum @musikverein.wien @theateramspittelberg @kunsthallewien @gartenbaukino @oeparl @hgm_wien @wienerstaatsoper @zooviennaschonbrunn\n\n#wienmitkindern #kinderwien #familienwien #wochenendewien #ausflugmitkindern #kindo #weihnachtenwien #adventwien",
-  "markierungen": MARK,
-  "altTexte": ["KinDo-Titelbild: Was machen wir am Wochenende? 18 Wochenend-Tipps für Wien, 19. – 20.12.",
+  "markierungen": [
+    {
+      "bild": 2,
+      "name": "wiener_stadthalle",
+      "x": 0.5,
+      "y": 0.5
+    },
+    {
+      "bild": 3,
+      "name": "technischesmuseumwien",
+      "x": 0.5,
+      "y": 0.5
+    },
+    {
+      "bild": 4,
+      "name": "wienxtra",
+      "x": 0.5,
+      "y": 0.5
+    },
+    {
+      "bild": 5,
+      "name": "nationalbibliothek",
+      "x": 0.5,
+      "y": 0.5
+    },
+    {
+      "bild": 6,
+      "name": "wienmuseum",
+      "x": 0.5,
+      "y": 0.5
+    },
+    {
+      "bild": 7,
+      "name": "musikverein.wien",
+      "x": 0.5,
+      "y": 0.5
+    },
+    {
+      "bild": 8,
+      "name": "theateramspittelberg",
+      "x": 0.5,
+      "y": 0.5
+    },
+    {
+      "bild": 9,
+      "name": "kunsthallewien",
+      "x": 0.5,
+      "y": 0.5
+    },
+    {
+      "bild": 10,
+      "name": "gartenbaukino",
+      "x": 0.5,
+      "y": 0.5
+    },
+    {
+      "bild": 11,
+      "name": "oeparl",
+      "x": 0.5,
+      "y": 0.5
+    },
+    {
+      "bild": 15,
+      "name": "hgm_wien",
+      "x": 0.5,
+      "y": 0.5
+    },
+    {
+      "bild": 16,
+      "name": "wienerstaatsoper",
+      "x": 0.5,
+      "y": 0.5
+    },
+    {
+      "bild": 19,
+      "name": "zooviennaschonbrunn",
+      "x": 0.5,
+      "y": 0.5
+    }
+  ],
+  "altTexte": [
+    "KinDo-Titelbild: Was machen wir am Wochenende? 18 Wochenend-Tipps für Wien, 19. – 20.12.",
     "Tipp 1: Weihnachtspostamt in der Stadthalle, Sa, 10 Uhr, Stadthalle 15. Bezirk, 0–12 Jahre, gratis",
     "Tipp 2: Winterexpress im Technischen Museum, Sa, 10 Uhr, Technisches Museum 14. Bezirk, 2–12 Jahre, 2 €",
     "Tipp 3: Weihnachtswerkstatt Stadtbox, Sa, 10 Uhr, Seestadt 22. Bezirk, 3–12 Jahre, gratis",
@@ -20,5 +100,6 @@
     "Tipp 16: Wenn es Winter wird, So, 13 Uhr, Stadtsaal 6. Bezirk, ab 4 Jahren",
     "Tipp 17: Sonne am Sonntag, So, 14 Uhr, Kuffner-Sternwarte 16. Bezirk, alle Alter, gratis",
     "Tipp 18: Kinder-Adventführung im Tiergarten, So, 14:30 Uhr, Tiergarten Schönbrunn 13. Bezirk, 3–12 Jahre, Führung gratis",
-    "Schlussbild: Noch mehr fürs Wochenende auf kindo.at – speichern, teilen, folgen"]
+    "Schlussbild: Noch mehr fürs Wochenende auf kindo.at – speichern, teilen, folgen"
+  ]
 }
