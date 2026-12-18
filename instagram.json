@@ -658,5 +658,20 @@
     "instagram": null,
     "quelle": "https://www.bezirksmuseum.at",
     "geprueft": "2026-12-14"
+  },
+  "WIENXTRA-Stadtbox": {
+    "instagram": "wienxtra",
+    "quelle": "https://www.wienxtra.at",
+    "geprueft": "2026-12-18"
+  },
+  "Kunsthalle Wien, Museumsplatz 1, 1070 Wien": {
+    "instagram": "kunsthallewien",
+    "quelle": "https://www.kunsthallewien.at",
+    "geprueft": "2026-12-18"
+  },
+  "Gartenbaukino": {
+    "instagram": "gartenbaukino",
+    "quelle": "https://www.gartenbaukino.at",
+    "geprueft": "2026-12-18"
   }
 }
