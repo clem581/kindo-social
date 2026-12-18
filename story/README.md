@@ -1,23 +1,23 @@
-# 5 Tipps für Freitag – 18.12.
+# 5 Tipps für Samstag – 19.12.
 
-![Tipp 1: Wiener Linien Adventmarkt](2026-12-18/01.png)
+![Tipp 1: Kasperl der Kinderfreunde](2026-12-19/01.png)
 
-**1. Wiener Linien Adventmarkt:** https://www.kindo.at/veranstaltungen/1468338
+**1. Kasperl der Kinderfreunde:** https://www.kindo.at/veranstaltungen/970778
 
-![Tipp 2: Hollis Grätzltour](2026-12-18/02.png)
+![Tipp 2: Inline Skating & Rollschuh](2026-12-19/02.png)
 
-**2. Hollis Grätzltour:** https://www.kindo.at/veranstaltungen/1276641
+**2. Inline Skating & Rollschuh:** https://www.kindo.at/veranstaltungen/1091331
 
-![Tipp 3: Atelier im Dom Museum](2026-12-18/03.png)
+![Tipp 3: Naturforschen als Erlebnis](2026-12-19/03.png)
 
-**3. Atelier im Dom Museum:** https://www.kindo.at/veranstaltungen/1059980
+**3. Naturforschen als Erlebnis:** https://www.kindo.at/veranstaltungen/1091408
 
-![Tipp 4: Neue Advent- und Weihnachtslieder](2026-12-18/04.png)
+![Tipp 4: Mission Weltall 2](2026-12-19/04.png)
 
-**4. Neue Advent- und Weihnachtslieder:** https://www.kindo.at/veranstaltungen/1997
+**4. Mission Weltall 2:** https://www.kindo.at/veranstaltungen/1091334
 
-![Tipp 5: Kasperl im Riverside](2026-12-18/05.png)
+![Tipp 5: Weihnachtskekse backen](2026-12-19/05.png)
 
-**5. Kasperl im Riverside:** https://www.kindo.at/veranstaltungen/1422582
+**5. Weihnachtskekse backen:** https://www.kindo.at/veranstaltungen/1091487
 
 Die Storys werden am Vortag automatisch gepostet. Der Bio-Link kindo.at/story führt danach auf Tipp 1.

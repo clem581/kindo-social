@@ -1,0 +1,10 @@
+{
+  "datum": "2026-12-19",
+  "tipps": [
+    { "kategorie": "Theater", "titel": "Kasperl der Kinderfreunde", "satz": "Kasperltheater in der Freien Bühne Wien.", "wann": "Sa, 11 & 13:30 Uhr", "wo": "Freie Bühne Wien, 4. Bezirk", "alter": "4–10 Jahre", "preis": "6 €", "link": "https://www.kindo.at/veranstaltungen/970778" },
+    { "kategorie": "Sport", "titel": "Inline Skating & Rollschuh", "satz": "Kostenloser, betreuter Skate-Unterricht in der SkateFACTORY.", "wann": "Sa, 14:30 Uhr", "wo": "SMS Donaustadt, 22. Bezirk", "alter": "6–13 Jahre", "preis": "gratis", "link": "https://www.kindo.at/veranstaltungen/1091331" },
+    { "kategorie": "Draußen", "titel": "Naturforschen als Erlebnis", "satz": "Geführte Natur-Aktion für Kinder auf den Steinhofgründen.", "wann": "Sa, 15 Uhr", "wo": "Steinhofgründe, 16. Bezirk", "alter": "3–6 Jahre", "preis": "gratis", "link": "https://www.kindo.at/veranstaltungen/1091408" },
+    { "kategorie": "Museum", "titel": "Mission Weltall 2", "satz": "Sonne, Mond & Sterne: Vorführung für Kinder im Planetarium.", "wann": "Sa, 15 Uhr", "wo": "Planetarium, 2. Bezirk", "alter": "5–8 Jahre", "preis": "6,50 €", "link": "https://www.kindo.at/veranstaltungen/1091334" },
+    { "kategorie": "Feste", "titel": "Weihnachtskekse backen", "satz": "Kinder backen Kekse beim Simmeringer Weihnachtsmarkt.", "wann": "Sa, 16 Uhr", "wo": "Enkplatz, 11. Bezirk", "alter": "5–12 Jahre", "preis": "3 €", "link": "https://www.kindo.at/veranstaltungen/1091487" }
+  ]
+}
