@@ -1,23 +1,23 @@
-# 5 Tipps für Samstag – 19.12.
+# 5 Tipps für Sonntag – 20.12.
 
-![Tipp 1: Kasperl der Kinderfreunde](2026-12-19/01.png)
+![Tipp 1: Weihnachtsdorf](2026-12-20/01.png)
 
-**1. Kasperl der Kinderfreunde:** https://www.kindo.at/veranstaltungen/970778
+**1. Weihnachtsdorf:** https://www.kindo.at/veranstaltungen/1330156
 
-![Tipp 2: Inline Skating & Rollschuh](2026-12-19/02.png)
+![Tipp 2: Open Day im mumok](2026-12-20/02.png)
 
-**2. Inline Skating & Rollschuh:** https://www.kindo.at/veranstaltungen/1091331
+**2. Open Day im mumok:** https://www.kindo.at/veranstaltungen/1556028
 
-![Tipp 3: Naturforschen als Erlebnis](2026-12-19/03.png)
+![Tipp 3: Märchen aus dem Winterwald](2026-12-20/03.png)
 
-**3. Naturforschen als Erlebnis:** https://www.kindo.at/veranstaltungen/1091408
+**3. Märchen aus dem Winterwald:** https://www.kindo.at/veranstaltungen/1204301
 
-![Tipp 4: Mission Weltall 2](2026-12-19/04.png)
+![Tipp 4: Weihnachtsfahrtage](2026-12-20/04.png)
 
-**4. Mission Weltall 2:** https://www.kindo.at/veranstaltungen/1091334
+**4. Weihnachtsfahrtage:** https://www.kindo.at/veranstaltungen/402119
 
-![Tipp 5: Weihnachtskekse backen](2026-12-19/05.png)
+![Tipp 5: Herr Holle hört Weihnachten](2026-12-20/05.png)
 
-**5. Weihnachtskekse backen:** https://www.kindo.at/veranstaltungen/1091487
+**5. Herr Holle hört Weihnachten:** https://www.kindo.at/veranstaltungen/1999
 
 Die Storys werden am Vortag automatisch gepostet. Der Bio-Link kindo.at/story führt danach auf Tipp 1.
