@@ -126,3 +126,8 @@
 2026-12-20 | https://www.kindo.at/veranstaltungen/1204301 | Märchen aus dem Winterwald
 2026-12-20 | https://www.kindo.at/veranstaltungen/402119 | Weihnachtsfahrtage
 2026-12-20 | https://www.kindo.at/veranstaltungen/1999 | Herr Holle hört Weihnachten
+2026-12-21 | https://www.kindo.at/veranstaltungen/1478179 | Weihnachtsmarkt im Park
+2026-12-21 | https://www.kindo.at/veranstaltungen/265245 | Taekwondo zum Kennenlernen
+2026-12-21 | https://www.kindo.at/veranstaltungen/1127952 | Mitmachkonzert
+2026-12-21 | https://www.kindo.at/veranstaltungen/1201736 | Barbara liest vor
+2026-12-21 | https://www.kindo.at/veranstaltungen/1091490 | Pippi feiert Weihnachten
