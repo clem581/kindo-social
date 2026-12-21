@@ -1,23 +1,23 @@
-# 5 Tipps für Montag – 21.12.
+# 5 Tipps für Dienstag – 22.12.
 
-![Tipp 1: Weihnachtsmarkt im Park](2026-12-21/01.png)
+![Tipp 1: Weihnachtsmarkt am Hof](2026-12-22/01.png)
 
-**1. Weihnachtsmarkt im Park:** https://www.kindo.at/veranstaltungen/1478179
+**1. Weihnachtsmarkt am Hof:** https://www.kindo.at/veranstaltungen/1526503
 
-![Tipp 2: Taekwondo zum Kennenlernen](2026-12-21/02.png)
+![Tipp 2: Die heilige Nacht](2026-12-22/02.png)
 
-**2. Taekwondo zum Kennenlernen:** https://www.kindo.at/veranstaltungen/265245
+**2. Die heilige Nacht:** https://www.kindo.at/veranstaltungen/1059796
 
-![Tipp 3: Mitmachkonzert](2026-12-21/03.png)
+![Tipp 3: Der Kasperl ist da](2026-12-22/03.png)
 
-**3. Mitmachkonzert:** https://www.kindo.at/veranstaltungen/1127952
+**3. Der Kasperl ist da:** https://www.kindo.at/veranstaltungen/1092946
 
-![Tipp 4: Barbara liest vor](2026-12-21/04.png)
+![Tipp 4: Kreativgeschichten](2026-12-22/04.png)
 
-**4. Barbara liest vor:** https://www.kindo.at/veranstaltungen/1201736
+**4. Kreativgeschichten:** https://www.kindo.at/veranstaltungen/2162
 
-![Tipp 5: Pippi feiert Weihnachten](2026-12-21/05.png)
+![Tipp 5: Silat: Kungfu aus Malaysia](2026-12-22/05.png)
 
-**5. Pippi feiert Weihnachten:** https://www.kindo.at/veranstaltungen/1091490
+**5. Silat: Kungfu aus Malaysia:** https://www.kindo.at/veranstaltungen/265445
 
 Die Storys werden am Vortag automatisch gepostet. Der Bio-Link kindo.at/story führt danach auf Tipp 1.
