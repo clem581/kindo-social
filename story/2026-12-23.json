@@ -1,0 +1,10 @@
+{
+  "datum": "2026-12-23",
+  "tipps": [
+    { "kategorie": "Feste", "titel": "Christkindlmarkt", "satz": "Weihnachtsmarkt für Familien.", "wann": "Mi, ab 10 Uhr", "wo": "Rathausplatz, 1. Bezirk", "alter": "alle Alter", "preis": "gratis", "link": "https://www.kindo.at/veranstaltungen/1330062" },
+    { "kategorie": "Theater", "titel": "Kasperl & Strolchi", "satz": "Kasperltheater im Shopping Center Nord.", "wann": "Mi, 16 Uhr", "wo": "Floridsdorf, 21. Bezirk", "alter": "3–8 Jahre", "link": "https://www.kindo.at/veranstaltungen/307533" },
+    { "kategorie": "Lesen", "titel": "Vorlesestunde", "satz": "Vorlesen für Kinder in der Bücherei Liesing.", "wann": "Mi, 16 Uhr", "wo": "Bücherei Liesing, 23. Bezirk", "alter": "ab 4 Jahren", "link": "https://www.kindo.at/veranstaltungen/1025645" },
+    { "kategorie": "Theater", "titel": "Schönbrunner Adventspiel", "satz": "Marionetten im Schloss Schönbrunn.", "wann": "Mi, 16 Uhr", "wo": "Hietzing, 13. Bezirk", "alter": "4–12 Jahre", "preis": "Kinder 15 €", "link": "https://www.kindo.at/veranstaltungen/1028099" },
+    { "kategorie": "Sport", "titel": "WTplus Tiger", "satz": "Kostenloses Probetraining in Kampfkunst.", "wann": "Mi, 16:30 & 17:30 Uhr", "wo": "Simmering, 11. Bezirk", "alter": "6–13 Jahre", "preis": "gratis", "link": "https://www.kindo.at/veranstaltungen/265382" }
+  ]
+}
