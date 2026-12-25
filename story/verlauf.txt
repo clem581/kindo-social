@@ -151,3 +151,8 @@
 2026-12-25 | https://www.kindo.at/veranstaltungen/1600412 | Slick City
 2026-12-25 | https://www.kindo.at/veranstaltungen/1586205 | Morgen, Findus, wird’s was geben
 2026-12-25 | https://www.kindo.at/veranstaltungen/290383 | Die Kinderzauberflöte
+2026-12-26 | https://www.kindo.at/veranstaltungen/243422 | Weihnachtsdorf
+2026-12-26 | https://www.kindo.at/veranstaltungen/1493838 | Winterexpress
+2026-12-26 | https://www.kindo.at/veranstaltungen/1404941 | Jumpin Prater
+2026-12-26 | https://www.kindo.at/veranstaltungen/930160 | Quiz: Dunkelheit und Licht
+2026-12-26 | https://www.kindo.at/veranstaltungen/379931 | Max und Moritz
