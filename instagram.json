@@ -678,5 +678,25 @@
     "instagram": "gartenbaukino",
     "quelle": "https://www.gartenbaukino.at",
     "geprueft": "2026-12-18"
+  },
+  "Leopold Museum": {
+    "instagram": "leopold_museum",
+    "quelle": "https://www.leopoldmuseum.org",
+    "geprueft": "2026-12-25"
+  },
+  "Metrokino (Filmarchiv Austria)": {
+    "instagram": "filmarchivaustria",
+    "quelle": "https://www.filmarchiv.at",
+    "geprueft": "2026-12-25"
+  },
+  "KLANGLICHT im Park": {
+    "instagram": "klanglichtimpark_soundoflight",
+    "quelle": "https://www.klanglichtimpark.at",
+    "geprueft": "2026-12-25"
+  },
+  "Zauberkasten-Museum": {
+    "instagram": null,
+    "quelle": "https://www.zauberkasten-museum.at",
+    "geprueft": "2026-12-25"
   }
 }
