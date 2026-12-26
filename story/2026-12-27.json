@@ -1,0 +1,10 @@
+{
+  "datum": "2026-12-27",
+  "tipps": [
+    { "kategorie": "Feste", "titel": "Neujahrsmarkt Favoriten", "satz": "Vorbeibummeln an 19 Ständen in der Fußgängerzone.", "wann": "So, ab 9 Uhr", "wo": "Fußgängerzone, 10. Bezirk", "alter": "alle Alter", "link": "https://www.kindo.at/veranstaltungen/1622669" },
+    { "kategorie": "Museum", "titel": "Familiensonntag", "satz": "Kinder und Eltern entdecken gemeinsam das Museum.", "wann": "So, 10 Uhr", "wo": "Möbelmuseum Wien, 7. Bezirk", "alter": "6–13 Jahre", "preis": "Kinder 12 €", "link": "https://www.kindo.at/veranstaltungen/1091509" },
+    { "kategorie": "Kino", "titel": "Kino für die Kleinsten", "satz": "Bunte Kurzfilme für Kinder im Stadtkino.", "wann": "So, 11 Uhr", "wo": "Künstlerhaus, 1. Bezirk", "alter": "3–6 Jahre", "preis": "6 €", "link": "https://www.kindo.at/veranstaltungen/1091452" },
+    { "kategorie": "Basteln", "titel": "Offenes Atelier", "satz": "Kreativ sein im Kunsthistorischen Museum.", "wann": "So, 14 Uhr", "wo": "KHM Wien, 1. Bezirk", "alter": "3–10 Jahre", "preis": "4,50 € + Eintritt", "link": "https://www.kindo.at/veranstaltungen/970597" },
+    { "kategorie": "Musik", "titel": "Der kleine Prinz", "satz": "Familienoper über die Reise des kleinen Prinzen.", "wann": "So, 14 & 16 Uhr", "wo": "Theater an der Wien, 6. Bezirk", "alter": "ab 6 Jahren", "preis": "ab 15 €", "link": "https://www.kindo.at/veranstaltungen/1231924" }
+  ]
+}
