@@ -1,0 +1,13 @@
+{
+  "art": "kurse",
+  "datum": "28.12. – 3.1.",
+  "tipps": [
+    { "start": "2026-12-28", "kategorie": "Basteln", "titel": "Wintercamp für Kindergartenkinder", "satz": "Ferienbetreuung in der Kleingruppe mit Frühstück, Mittagessen und Jause, 4 Tage.", "wann": "ab Mo 28.12., 8 bis 16 Uhr", "wo": "Eltern Kind Begleitung, 17. Bezirk", "alter": "3–6 Jahre", "preis": "242 €", "veranstalter": "Spielraum Eltern Kind Begleitung" },
+    { "start": "2026-12-28", "kategorie": "Sport", "titel": "Klettern, Basteln und Achtsamkeit", "satz": "Feriencamp in zwei Altersgruppen (4–7 und 8–12 Jahre), 3 Tage.", "wann": "Mo 28.12. – Mi 30.12.", "wo": "ANKERZEIT, 22. Bezirk", "alter": "4–12 Jahre", "preis": "290 €", "veranstalter": "ANKERZEIT" },
+    { "start": "2026-12-28", "kategorie": "Basteln", "titel": "Offene Werkstatt für Kids", "satz": "Feriencamp in der Werkstatt, 4 Tage von Montag bis Donnerstag.", "wann": "Mo 28.12. – Do 31.12.", "wo": "Verein workstations, 3. Bezirk", "alter": "5–9 Jahre", "preis": "350 €", "veranstalter": "Verein workstations" },
+    { "start": "2026-12-28", "kategorie": "Draußen", "titel": "Wildnis-Camp in den Ferien", "satz": "Feriencamp zum Thema Wildnis, 3 Tage von Montag bis Mittwoch.", "wann": "Mo 28.12. – Mi 30.12.", "wo": "Tee-Nager, 15. Bezirk", "alter": "5–15 Jahre", "preis": "300 €", "veranstalter": "Tee-Nager powered by Popkultur" },
+    { "start": "2026-12-28", "kategorie": "Basteln", "titel": "Lego Spike Camp", "satz": "Feriencamp rund um Lego Spike, 3 Tage, an vier Standorten in Wien.", "wann": "Mo 28.12. – Mi 30.12.", "wo": "Robbo Club, 2., 3., 9. und 23. Bezirk", "alter": "6–10 Jahre", "preis": "309 €", "veranstalter": "Robbo Club Wien" },
+    { "start": "2026-12-28", "kategorie": "Basteln", "titel": "Spiele programmieren mit Scratch", "satz": "Feriencamp: eigene Computerspiele programmieren, 3 Tage.", "wann": "ab Mo 28.12., 8 bis 16 Uhr", "wo": "RoboManiac, 3. Bezirk", "alter": "8–14 Jahre", "preis": "260 €", "veranstalter": "RoboManiac Wien" },
+    { "start": "2026-12-28", "kategorie": "Basteln", "titel": "Zeichenkurs & Mappenvorbereitung", "satz": "Die Basics des Zeichnens kennenlernen oder vertiefen, 3 Einheiten.", "wann": "ab Mo 28.12., 10–12:30 Uhr", "wo": "studio linea, 7. Bezirk", "alter": "12–14 Jahre", "preis": "150 €", "veranstalter": "studio linea" }
+  ]
+}
