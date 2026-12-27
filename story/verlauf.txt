@@ -161,3 +161,8 @@
 2026-12-27 | https://www.kindo.at/veranstaltungen/1091452 | Kino für die Kleinsten
 2026-12-27 | https://www.kindo.at/veranstaltungen/970597 | Offenes Atelier
 2026-12-27 | https://www.kindo.at/veranstaltungen/1231924 | Der kleine Prinz
+2026-12-28 | https://www.kindo.at/veranstaltungen/1020740 | Silvestermarkt Floridsdorf
+2026-12-28 | https://www.kindo.at/veranstaltungen/1056132 | Für Familien: Move it!
+2026-12-28 | https://www.kindo.at/veranstaltungen/1573453 | MINT-Labor „Winter“
+2026-12-28 | https://www.kindo.at/veranstaltungen/1130998 | Alfonis Weihnachtszirkus
+2026-12-28 | https://www.kindo.at/veranstaltungen/1541528 | CoderDojo Wien
