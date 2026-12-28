@@ -1,0 +1,24 @@
+{
+  "art": "woche",
+  "datum": "29.12. – 1.1.",
+  "tipps": [
+    { "kategorie": "Museum", "titel": "Ab ins Parlament", "satz": "Rätselrundgang im Parlament für Kinder und Familien.", "wann": "Di, 14 Uhr", "wo": "Parlament, 1. Bezirk", "alter": "6–10 Jahre", "preis": "gratis", "veranstalter": "Parlament" },
+    { "kategorie": "Ausflug", "titel": "Winter-Spielenachmittag", "satz": "Kinder probieren mit ihren Familien Spiele aus.", "wann": "Di, 14 Uhr", "wo": "WIENXTRA-Spielebox, 8. Bezirk", "alter": "3–13 Jahre", "preis": "gratis", "veranstalter": "Spielraum der WIENXTRA-Spielebox" },
+    { "kategorie": "Kino", "titel": "Schneeflocke & Wollsocke", "satz": "Kurzfilm-Programm im Kinderkino in der Urania.", "wann": "Di, 14 Uhr", "wo": "Cinemagic Urania, 1. Bezirk", "alter": "ab 4 Jahren", "preis": "6 €", "veranstalter": "WIENXTRA-Cinemagic in der Urania" },
+    { "kategorie": "Theater", "titel": "Tri Tra Trallala – der Kasperl ist da", "satz": "Kostenloses Kasperltheater im Einkaufsquartier.", "wann": "Di, 15 & 17 Uhr", "wo": "Q19 Döbling, 19. Bezirk", "alter": "3–8 Jahre", "preis": "gratis", "veranstalter": "Q19 Einkaufsquartier Döbling" },
+    { "kategorie": "Basteln", "titel": "Kreativ-Werkstatt „Schneemänner“", "satz": "Workshop für die Kleinsten gemeinsam mit ihren Eltern.", "wann": "Di, 15 Uhr", "wo": "Lumis Entdeckerhaus, 10. Bezirk", "alter": "1–4 Jahre", "preis": "15 €", "veranstalter": "Lumis Entdeckerhaus" },
+    { "kategorie": "Draußen", "titel": "Erlebnisspaziergang in Neuwaldegg", "satz": "Kostenlose Naturwanderung im Rahmen des WienXtra-Ferienspiels.", "wann": "Mi, 10 Uhr", "wo": "Neuwaldegg, 17. Bezirk", "alter": "alle Alter", "preis": "gratis" },
+    { "kategorie": "Basteln", "titel": "Viel Glück! Glücksbringer basteln", "satz": "Familienworkshop: Bastelt eure persönlichen Glücksbringer.", "wann": "Mi, 10:15 & 14 Uhr", "wo": "mumok, 7. Bezirk", "alter": "3–12 Jahre", "veranstalter": "mumok – Museum moderner Kunst" },
+    { "kategorie": "Ausflug", "titel": "Elsa und der große Bär", "satz": "Eine Sternengeschichte im Planetarium.", "wann": "Mi, 15 Uhr", "wo": "Planetarium, 2. Bezirk", "alter": "4–7 Jahre", "preis": "Kinder 6,50 €", "veranstalter": "Planetarium Wien" },
+    { "kategorie": "Kino", "titel": "Der Zauberer von Oz", "satz": "Kinderkino in den Weihnachtsferien, in deutscher Fassung.", "wann": "Mi, 15 Uhr", "wo": "Votiv Kino, 9. Bezirk", "alter": "4–12 Jahre", "veranstalter": "Votiv Kino" },
+    { "kategorie": "Theater", "titel": "Science Busters 4 Kids", "satz": "Wissenschaftsshow: „Wer nichts weiß, muss alles glauben!“", "wann": "Mi, 15:30 Uhr", "wo": "Stadtsaal, 6. Bezirk", "alter": "ab 7 Jahren", "veranstalter": "Stadtsaal Wien, 1060 Wien" },
+    { "kategorie": "Lesen", "titel": "Vorlesestunde", "satz": "Geschichten hören in der Bücherei Liesing.", "wann": "Mi, 16 Uhr", "wo": "Bücherei Liesing, 23. Bezirk", "alter": "ab 4 Jahren" },
+    { "kategorie": "Musik", "titel": "Silvesterkonzert für Kinder", "satz": "Walzer und Polkas im NEST am Karlsplatz.", "wann": "Do, 11 & 13 Uhr", "wo": "NEST, 1. Bezirk", "alter": "ab 6 Jahren", "veranstalter": "NEST – Neue Staatsoper im Künstlerhaus" },
+    { "kategorie": "Ausflug", "titel": "Zu Besuch bei den Trabrennpferden", "satz": "Stallführung im Trabrennpark Krieau.", "wann": "Do, 11 Uhr", "wo": "Trabrennpark Krieau, 2. Bezirk", "alter": "6–13 Jahre", "preis": "8 €", "veranstalter": "Trabrennpark Krieau" },
+    { "kategorie": "Feste", "titel": "Kinder-Silvesterparty", "satz": "Am Nachmittag ins neue Jahr feiern – mit Anmeldung.", "wann": "Do, 13–17 Uhr", "wo": "Ohlala Partyraum, 14. Bezirk", "alter": "alle Alter", "preis": "Kinder 17 €", "veranstalter": "Ohlala Partyraum, Hadikgasse 156, 1140 Wien" },
+    { "kategorie": "Feste", "titel": "Wiener Silvesterpfad", "satz": "Open-Air-Fest in der Innenstadt, am Rathausplatz und im Prater.", "wann": "Do, ab 14 Uhr", "wo": "Innere Stadt, 1. Bezirk", "alter": "alle Alter", "preis": "gratis" },
+    { "kategorie": "Musik", "titel": "Neujahrskonzert live", "satz": "Klassik bei freiem Eintritt, auch am Riesenradplatz im Prater.", "wann": "Fr, 11:15 Uhr", "wo": "Stephansplatz, 1. Bezirk", "alter": "alle Alter", "preis": "gratis" },
+    { "kategorie": "Sport", "titel": "Weihnachtliche Bärenrallye", "satz": "Boulder-Rallye für Kinder in der Kletterhalle.", "wann": "Fr, ab 14 Uhr", "wo": "boulderbar Hannovergasse, 20. Bezirk", "alter": "ab 3 Jahren", "veranstalter": "boulderbar Hannovergasse" },
+    { "kategorie": "Theater", "titel": "Praterkasperl: Das Glücksschweinderl", "satz": "Kasperltheater zum neuen Jahr im Prater.", "wann": "Fr, 15 & 16 Uhr", "wo": "Wiener Praterkasperl, 2. Bezirk", "alter": "3–10 Jahre", "preis": "5,90 €", "veranstalter": "Original Wiener Praterkasperl · Prater 80A, 1020 Wien" }
+  ]
+}
