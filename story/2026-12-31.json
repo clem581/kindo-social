@@ -1,0 +1,10 @@
+{
+  "datum": "2026-12-31",
+  "tipps": [
+    { "kategorie": "Tanzen", "titel": "Schimmer", "satz": "Tanzinstallation für Babys.", "wann": "Do, 10 Uhr", "wo": "Dschungel Wien, 7. Bezirk", "alter": "6–18 Monate", "link": "https://www.kindo.at/veranstaltungen/157154" },
+    { "kategorie": "Museum", "titel": "Monet bis Chagall", "satz": "Winter-Ferienspiel für Kinder.", "wann": "Do, 10:30 Uhr", "wo": "ALBERTINA, 1. Bezirk", "alter": "6–12 Jahre", "preis": "6,50 €", "link": "https://www.kindo.at/veranstaltungen/293899" },
+    { "kategorie": "Musik", "titel": "Die Zauberflöte", "satz": "Mozart als Kinderoper in der Krypta.", "wann": "Do, 11:30 & 14:30 Uhr", "wo": "Peterskirche, 1. Bezirk", "alter": "ab 3 Jahren", "preis": "Kinder 15 €", "link": "https://www.kindo.at/veranstaltungen/1604916" },
+    { "kategorie": "Feste", "titel": "Wintermarkt am Riesenrad", "satz": "Live-Musik und Essen im Prater.", "wann": "Do, ab 12 Uhr", "wo": "Prater, 2. Bezirk", "alter": "alle Alter", "preis": "gratis", "link": "https://www.kindo.at/veranstaltungen/1330232" },
+    { "kategorie": "Kino", "titel": "Das Neinhorn", "satz": "Silvester-Kino für Familien.", "wann": "Do, ab 13:30 Uhr", "wo": "Donau Zentrum, 22. Bezirk", "alter": "3–10 Jahre", "link": "https://www.kindo.at/veranstaltungen/1544971" }
+  ]
+}

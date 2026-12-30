@@ -1,23 +1,23 @@
-# 5 Tipps für Mittwoch – 30.12.
+# 5 Tipps für Donnerstag – 31.12.
 
-![Tipp 1: Coole Sicherheitstipps](2026-12-30/01.png)
+![Tipp 1: Schimmer](2026-12-31/01.png)
 
-**1. Coole Sicherheitstipps:** https://www.kindo.at/veranstaltungen/1405027
+**1. Schimmer:** https://www.kindo.at/veranstaltungen/157154
 
-![Tipp 2: Mini-Treff im Seversaal](2026-12-30/02.png)
+![Tipp 2: Monet bis Chagall](2026-12-31/02.png)
 
-**2. Mini-Treff im Seversaal:** https://www.kindo.at/veranstaltungen/594821
+**2. Monet bis Chagall:** https://www.kindo.at/veranstaltungen/293899
 
-![Tipp 3: Glücksbringer basteln](2026-12-30/03.png)
+![Tipp 3: Die Zauberflöte](2026-12-31/03.png)
 
-**3. Glücksbringer basteln:** https://www.kindo.at/veranstaltungen/307721
+**3. Die Zauberflöte:** https://www.kindo.at/veranstaltungen/1604916
 
-![Tipp 4: Ronja Räubertochter](2026-12-30/04.png)
+![Tipp 4: Wintermarkt am Riesenrad](2026-12-31/04.png)
 
-**4. Ronja Räubertochter:** https://www.kindo.at/veranstaltungen/1421671
+**4. Wintermarkt am Riesenrad:** https://www.kindo.at/veranstaltungen/1330232
 
-![Tipp 5: Zauberkastenerlebnisse](2026-12-30/05.png)
+![Tipp 5: Das Neinhorn](2026-12-31/05.png)
 
-**5. Zauberkastenerlebnisse:** https://www.kindo.at/veranstaltungen/1404957
+**5. Das Neinhorn:** https://www.kindo.at/veranstaltungen/1544971
 
 Die Storys werden am Vortag automatisch gepostet. Der Bio-Link kindo.at/story führt danach auf Tipp 1.
