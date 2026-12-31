@@ -181,3 +181,8 @@
 2026-12-31 | https://www.kindo.at/veranstaltungen/1604916 | Die Zauberflöte
 2026-12-31 | https://www.kindo.at/veranstaltungen/1330232 | Wintermarkt am Riesenrad
 2026-12-31 | https://www.kindo.at/veranstaltungen/1544971 | Das Neinhorn
+2027-01-01 | https://www.kindo.at/veranstaltungen/1367325 | Weihnachtsmarkt Schönbrunn
+2027-01-01 | https://www.kindo.at/veranstaltungen/1398432 | Neujahrskonzert live
+2027-01-01 | https://www.kindo.at/veranstaltungen/843661 | Weihnachtliche Bärenrallye
+2027-01-01 | https://www.kindo.at/veranstaltungen/1698002 | Neujahrsstart für Familien
+2027-01-01 | https://www.kindo.at/veranstaltungen/1493781 | Klanglicht im Park

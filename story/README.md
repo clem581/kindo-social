@@ -1,23 +1,23 @@
-# 5 Tipps für Donnerstag – 31.12.
+# 5 Tipps für Freitag – 1.1.
 
-![Tipp 1: Schimmer](2026-12-31/01.png)
+![Tipp 1: Weihnachtsmarkt Schönbrunn](2027-01-01/01.png)
 
-**1. Schimmer:** https://www.kindo.at/veranstaltungen/157154
+**1. Weihnachtsmarkt Schönbrunn:** https://www.kindo.at/veranstaltungen/1367325
 
-![Tipp 2: Monet bis Chagall](2026-12-31/02.png)
+![Tipp 2: Neujahrskonzert live](2027-01-01/02.png)
 
-**2. Monet bis Chagall:** https://www.kindo.at/veranstaltungen/293899
+**2. Neujahrskonzert live:** https://www.kindo.at/veranstaltungen/1398432
 
-![Tipp 3: Die Zauberflöte](2026-12-31/03.png)
+![Tipp 3: Weihnachtliche Bärenrallye](2027-01-01/03.png)
 
-**3. Die Zauberflöte:** https://www.kindo.at/veranstaltungen/1604916
+**3. Weihnachtliche Bärenrallye:** https://www.kindo.at/veranstaltungen/843661
 
-![Tipp 4: Wintermarkt am Riesenrad](2026-12-31/04.png)
+![Tipp 4: Neujahrsstart für Familien](2027-01-01/04.png)
 
-**4. Wintermarkt am Riesenrad:** https://www.kindo.at/veranstaltungen/1330232
+**4. Neujahrsstart für Familien:** https://www.kindo.at/veranstaltungen/1698002
 
-![Tipp 5: Das Neinhorn](2026-12-31/05.png)
+![Tipp 5: Klanglicht im Park](2027-01-01/05.png)
 
-**5. Das Neinhorn:** https://www.kindo.at/veranstaltungen/1544971
+**5. Klanglicht im Park:** https://www.kindo.at/veranstaltungen/1493781
 
 Die Storys werden am Vortag automatisch gepostet. Der Bio-Link kindo.at/story führt danach auf Tipp 1.

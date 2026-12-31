@@ -1,0 +1,10 @@
+{
+  "datum": "2027-01-01",
+  "tipps": [
+    { "kategorie": "Feste", "titel": "Weihnachtsmarkt Schönbrunn", "satz": "Marktbummel im Ehrenhof des Schlosses.", "wann": "Fr, ab 10 Uhr", "wo": "Schönbrunn, 13. Bezirk", "alter": "alle Alter", "preis": "gratis", "link": "https://www.kindo.at/veranstaltungen/1367325" },
+    { "kategorie": "Musik", "titel": "Neujahrskonzert live", "satz": "Klassik für alle, auch am Riesenradplatz im Prater.", "wann": "Fr, 11:15 Uhr", "wo": "Stephansplatz, 1. Bezirk", "alter": "alle Alter", "preis": "gratis", "link": "https://www.kindo.at/veranstaltungen/1398432" },
+    { "kategorie": "Sport", "titel": "Weihnachtliche Bärenrallye", "satz": "Boulder-Rallye für Kinder in der Kletterhalle.", "wann": "Fr, 14 Uhr", "wo": "boulderbar, 20. Bezirk", "alter": "ab 3 Jahren", "link": "https://www.kindo.at/veranstaltungen/843661" },
+    { "kategorie": "Ausflug", "titel": "Neujahrsstart für Familien", "satz": "Beim Italiener, mit kleinen Gratis-Kostproben.", "wann": "Fr, 15 Uhr", "wo": "Buffalino, 18. Bezirk", "alter": "alle Alter", "link": "https://www.kindo.at/veranstaltungen/1698002" },
+    { "kategorie": "Draußen", "titel": "Klanglicht im Park", "satz": "Rundgang mit Licht- und Klangkunst.", "wann": "Fr, 16:30 Uhr", "wo": "Belvedere, 3. Bezirk", "alter": "alle Alter", "preis": "Kinder 14,90 €", "link": "https://www.kindo.at/veranstaltungen/1493781" }
+  ]
+}
