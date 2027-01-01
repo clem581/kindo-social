@@ -186,3 +186,8 @@
 2027-01-01 | https://www.kindo.at/veranstaltungen/843661 | Weihnachtliche Bärenrallye
 2027-01-01 | https://www.kindo.at/veranstaltungen/1698002 | Neujahrsstart für Familien
 2027-01-01 | https://www.kindo.at/veranstaltungen/1493781 | Klanglicht im Park
+2027-01-02 | https://www.kindo.at/veranstaltungen/1584865 | Donaurauschen
+2027-01-02 | https://www.kindo.at/veranstaltungen/1666663 | Magisches Weihnachten
+2027-01-02 | https://www.kindo.at/veranstaltungen/1501916 | Voltigieren St. Stephan
+2027-01-02 | https://www.kindo.at/veranstaltungen/1501925 | Der Eisbärkönig
+2027-01-02 | https://www.kindo.at/veranstaltungen/1522058 | Imperial Lights
