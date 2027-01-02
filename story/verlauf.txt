@@ -191,3 +191,8 @@
 2027-01-02 | https://www.kindo.at/veranstaltungen/1501916 | Voltigieren St. Stephan
 2027-01-02 | https://www.kindo.at/veranstaltungen/1501925 | Der Eisbärkönig
 2027-01-02 | https://www.kindo.at/veranstaltungen/1522058 | Imperial Lights
+2027-01-03 | https://www.kindo.at/veranstaltungen/985977 | Winterduft liegt in der Luft
+2027-01-03 | https://www.kindo.at/veranstaltungen/1350183 | Laban, das kleine Gespenst
+2027-01-03 | https://www.kindo.at/veranstaltungen/1591320 | Modelleisenbahn-Fahrtag
+2027-01-03 | https://www.kindo.at/veranstaltungen/1501940 | Squash-Schnupperkurs
+2027-01-03 | https://www.kindo.at/veranstaltungen/366527 | Klassik Cool! Alles Walzer! Neujahrskonzert für Kinder

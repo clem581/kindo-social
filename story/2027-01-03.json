@@ -1,0 +1,10 @@
+{
+  "datum": "2027-01-03",
+  "tipps": [
+    { "kategorie": "Basteln", "titel": "Winterduft liegt in der Luft", "satz": "Ein Kreativworkshop für Kinder im Museum.", "wann": "So, 10 & 14 Uhr", "wo": "Heidi Horten Collection, 1. Bezirk", "alter": "6–12 Jahre", "preis": "Kinder 7 €", "link": "https://www.kindo.at/veranstaltungen/985977" },
+    { "kategorie": "Kino", "titel": "Laban, das kleine Gespenst", "satz": "Animationsfilm im Kinderkino in der Urania.", "wann": "So, 11 Uhr", "wo": "Cinemagic Urania, 1. Bezirk", "alter": "ab 4 Jahren", "preis": "6 €", "link": "https://www.kindo.at/veranstaltungen/1350183" },
+    { "kategorie": "Ausflug", "titel": "Modelleisenbahn-Fahrtag", "satz": "Modellzüge in Fahrt für Kinder und Erwachsene.", "wann": "So, 14 Uhr", "wo": "Modellbahn Ottakring, 16. Bezirk", "alter": "alle Alter", "preis": "gratis", "link": "https://www.kindo.at/veranstaltungen/1591320" },
+    { "kategorie": "Sport", "titel": "Squash-Schnupperkurs", "satz": "Erste Schritte am Squashcourt für Kinder.", "wann": "So, 14 Uhr", "wo": "C19, 19. Bezirk", "alter": "8–13 Jahre", "preis": "12 €", "link": "https://www.kindo.at/veranstaltungen/1501940" },
+    { "kategorie": "Musik", "titel": "Klassik Cool! Alles Walzer!", "satz": "Neujahrskonzert für Kinder zum Mitmachen.", "wann": "So, 16 Uhr", "wo": "Haus der Musik, 1. Bezirk", "alter": "ab 2 Jahren", "preis": "16 €", "link": "https://www.kindo.at/veranstaltungen/366527", "verifiziert": "Klassik Cool! Alles Walzer! Neujahrskonzert für Kinder" }
+  ]
+}
